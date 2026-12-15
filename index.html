@@ -1212,8 +1212,8 @@ footer{border-top:1px solid var(--border)}
       <span class="floating-heart">♡</span><span class="floating-heart">♡</span>
       <span class="floating-heart">♡</span><span class="floating-heart">♡</span>
       <div class="thank-you-heart">💗</div>
-      <h2>Thank You, Lovely!</h2>
-      <p>Your enquiry means a lot to me. I’ll get back to you as soon as possible.</p>
+      <h2 id="thankYouHeading">Thank You, Lovely!</h2>
+      <p id="thankYouMessage" role="status" aria-live="polite">Your enquiry request is being sent. Please keep this page open for a moment.</p>
       <p style="margin-top:16px">Stay lovely and keep shining! 🎀</p>
       <p style="margin-top:12px;font-family:'Playfair Display',serif">With love, Aditi ♡</p>
     </div>
@@ -1277,18 +1277,21 @@ footer{border-top:1px solid var(--border)}
   const form = document.getElementById("portfolioEnquiryForm");
   const button = document.getElementById("submitEnquiryButton");
   const status = document.getElementById("formStatus");
+  const content = document.getElementById("enquiryContent");
+  const thankYou = document.getElementById("thankYouScreen");
+  const thankYouHeading = document.getElementById("thankYouHeading");
+  const thankYouMessage = document.getElementById("thankYouMessage");
 
-  if (!form || !button || !status) return;
+  if (!form || !button || !status || !content || !thankYou ||
+      !thankYouHeading || !thankYouMessage) return;
 
   let formStartedAt = Date.now();
 
-  form.addEventListener("submit", async (event) => {
+  form.addEventListener("submit", (event) => {
     event.preventDefault();
-
-    if (!form.reportValidity()) return;
+    if (!form.reportValidity() || button.disabled) return;
 
     const values = new FormData(form);
-
     const payload = {
       name: String(values.get("name") || "").trim(),
       email: String(values.get("email") || "").trim(),
@@ -1300,40 +1303,51 @@ footer{border-top:1px solid var(--border)}
     };
 
     button.disabled = true;
-    button.textContent = "Submitting...";
-    status.classList.remove("success-message");
+    button.textContent = "Sending...";
     status.textContent = "Sending your enquiry...";
+    thankYouHeading.textContent = "Thank You, Lovely!";
+    thankYouMessage.textContent =
+      "Your enquiry request is being sent. Please keep this page open for a moment.";
 
+    // Start the Google Sheets request, then show the acknowledgement immediately.
+    // The no-cors response cannot be inspected by the browser, but a network failure
+    // will return the form so the visitor can try again.
+    let request;
     try {
-      await fetch(WEB_APP_URL, {
+      request = fetch(WEB_APP_URL, {
         method: "POST",
         mode: "no-cors",
-        headers: {
-          "Content-Type": "text/plain;charset=utf-8"
-        },
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
         body: JSON.stringify(payload)
       });
+    } catch (error) {
+      request = Promise.reject(error);
+    }
 
-      const content = document.getElementById("enquiryContent");
-      const thankYou = document.getElementById("thankYouScreen");
-      content.classList.add("closing");
-      setTimeout(() => {
-        content.style.display = "none";
-        thankYou.classList.add("show");
-      }, 550);
+    content.classList.add("closing");
+    window.setTimeout(() => {
+      content.style.display = "none";
+      thankYou.classList.add("show");
+    }, 220);
+
+    request.then(() => {
       form.reset();
       formStartedAt = Date.now();
-
-    } catch (error) {
-      status.classList.remove("success-message");
-
-      status.textContent =
-        "We couldn't send your enquiry. Please email me directly at " +
-        "aditidhumal05@gmail.com.";
-    } finally {
-      button.disabled = false;
-      button.textContent = "Submit Enquiry";
-    }
+      thankYouMessage.textContent =
+        "Your enquiry request has been sent. I’ll get back to you as soon as possible.";
+    }).catch(() => {
+      thankYou.classList.remove("show");
+      window.setTimeout(() => {
+        thankYou.style.display = "none";
+        content.style.display = "";
+        content.classList.remove("closing");
+        status.classList.remove("success-message");
+        status.textContent =
+          "Your enquiry could not be sent. Please try again or email me at aditidhumal05@gmail.com.";
+        button.disabled = false;
+        button.textContent = "Try Again";
+      }, 250);
+    });
   });
 })();
 </script>
