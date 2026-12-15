@@ -1,12 +1,11 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Aditi Dhumal | Professional Portfolio</title>
-<meta name="description" content="Aditi Dhumal's professional portfolio in web development, data analytics and business analysis.">
+<title>Aditi Dhumal | IT Business Analyst & Technology Professional</title>
+<meta name="description" content="Aditi Dhumal's professional portfolio showcasing business analysis, operations, web development and technical projects.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,7 +41,7 @@ nav {
     position: sticky;
     top: 0;
     z-index: 100;
-    background: rgba(255,250,249,.96);
+    background: rgba(255,250,249,.97);
     backdrop-filter: blur(12px);
     padding: 18px 8%;
     display: flex;
@@ -60,7 +59,7 @@ nav {
 
 nav ul {
     display: flex;
-    gap: 22px;
+    gap: 20px;
     list-style: none;
     flex-wrap: wrap;
 }
@@ -110,7 +109,7 @@ section {
 }
 
 .hero p {
-    max-width: 650px;
+    max-width: 680px;
     color: var(--muted);
     font-size: 16px;
 }
@@ -147,6 +146,7 @@ section {
     color: white;
     font-weight: 600;
     transition: .3s;
+    border: 1px solid var(--dark-pink);
 }
 
 .btn:hover {
@@ -157,7 +157,6 @@ section {
 .btn-outline {
     background: transparent;
     color: var(--dark-pink);
-    border: 1px solid var(--dark-pink);
 }
 
 .heading {
@@ -168,7 +167,7 @@ section {
 
 .subtitle {
     color: var(--muted);
-    max-width: 780px;
+    max-width: 850px;
 }
 
 .about {
@@ -193,9 +192,10 @@ section {
 }
 
 .skills-grid,
-.projects-grid {
+.projects-grid,
+.certifications-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
     gap: 22px;
     margin-top: 35px;
 }
@@ -242,6 +242,59 @@ section {
     font-weight: 600;
 }
 
+.experience {
+    background: white;
+}
+
+.timeline {
+    border-left: 2px solid var(--pink);
+    padding-left: 25px;
+    margin-top: 35px;
+}
+
+.timeline-item {
+    margin-bottom: 35px;
+    position: relative;
+}
+
+.timeline-item::before {
+    content: "";
+    width: 12px;
+    height: 12px;
+    background: var(--dark-pink);
+    border-radius: 50%;
+    position: absolute;
+    left: -32px;
+    top: 8px;
+}
+
+.timeline-item h3 {
+    color: var(--dark-pink);
+    font-size: 20px;
+}
+
+.timeline-item .company {
+    font-weight: 700;
+    color: var(--text);
+    font-size: 14px;
+}
+
+.timeline-item .date {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.timeline-item ul {
+    padding-left: 20px;
+    margin-top: 12px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.timeline-item li {
+    margin-bottom: 7px;
+}
+
 .projects {
     background: var(--light-pink);
 }
@@ -253,32 +306,23 @@ section {
     letter-spacing: 2px;
 }
 
-.project-link {
+.project-tech {
     display: inline-block;
-    margin-top: 15px;
+    background: var(--light-pink);
+    color: #a85f7b;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    margin: 12px 3px 0 0;
+}
+
+.project-status {
+    display: inline-block;
+    font-size: 11px;
     color: var(--dark-pink);
-    font-weight: bold;
-    text-decoration: none;
-}
-
-.timeline {
-    border-left: 2px solid var(--pink);
-    padding-left: 25px;
-    margin-top: 30px;
-}
-
-.timeline-item {
-    margin-bottom: 30px;
-}
-
-.timeline-item h3 {
-    color: var(--dark-pink);
-    font-size: 19px;
-}
-
-.timeline-item p {
-    color: var(--muted);
-    font-size: 14px;
+    font-weight: 700;
+    margin-top: 12px;
 }
 
 .education {
@@ -286,11 +330,19 @@ section {
 }
 
 .notice {
-    background: #fff1f5;
+    background: var(--light-pink);
     padding: 18px;
     border-radius: 12px;
     margin-top: 22px;
     color: var(--muted);
+}
+
+.certifications {
+    background: var(--cream);
+}
+
+.certifications-grid .card {
+    padding: 22px;
 }
 
 .contact {
@@ -327,6 +379,7 @@ section {
 .contact-item a {
     color: var(--muted);
     text-decoration: none;
+    font-size: 14px;
 }
 
 .contact-item a:hover {
@@ -393,7 +446,6 @@ section {
 .enquiry-form button {
     width: 100%;
     margin-top: 20px;
-    border: none;
     cursor: pointer;
     font-family: inherit;
     font-size: 15px;
@@ -476,6 +528,7 @@ footer {
 
 <nav>
     <div class="logo">ADITI.</div>
+
     <ul>
         <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
@@ -483,6 +536,7 @@ footer {
         <li><a href="#experience">Experience</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#education">Education</a></li>
+        <li><a href="#certifications">Certifications</a></li>
         <li><a href="#contact">Contact</a></li>
     </ul>
 </nav>
@@ -490,17 +544,20 @@ footer {
 <!-- HOME -->
 
 <section class="hero" id="home">
+
     <div>
-        <span class="tag">// TECHNOLOGY & BUSINESS</span>
+        <span class="tag">// IT BUSINESS ANALYST | BUSINESS OPERATIONS</span>
 
         <h1>Hello, I'm <span>Aditi Dhumal.</span></h1>
 
         <p>
-            Computer Technology graduate with professional
-            experience in business development and exposure
-            to web development. Passionate about building
-            digital experiences, analysing data and solving
-            business problems through technology.
+            Business and technology professional with 3.9 years
+            of combined experience across business operations,
+            web development, client management, team coordination
+            and performance tracking.
+
+            I enjoy analysing business activities, understanding
+            requirements and solving problems through technology.
         </p>
 
         <div class="buttons">
@@ -512,254 +569,475 @@ footer {
     <div class="hero-photo">
         <img src="AD.jpeg" alt="Aditi Dhumal">
     </div>
+
 </section>
 
 <!-- ABOUT -->
 
 <section class="about" id="about">
+
     <span class="tag">GET TO KNOW ME</span>
     <h2 class="heading">About Me</h2>
 
     <div class="about-content">
+
         <div class="about-photo">
             <img src="AD.jpeg" alt="Aditi Dhumal professional portrait">
         </div>
 
         <div>
             <p class="subtitle">
-                I'm Aditi Dhumal, with an academic background
-                in Computer Technology and professional
-                experience across business development,
-                management and web development.
+                I'm Aditi Dhumal, a business and technology
+                professional with a background in Computer
+                Engineering and experience across business
+                analysis, business operations and web development.
 
                 <br><br>
 
-                My journey has given me exposure to both
-                technical concepts and business operations.
-                I enjoy understanding problems, communicating
-                with people and finding practical solutions.
+                Over 3.9 years of combined experience, I have
+                worked on business requirements, documentation,
+                operational performance, stakeholder coordination,
+                client management and technical projects.
 
                 <br><br>
 
-                I am now focused on transitioning into a
-                technology-oriented career, particularly
-                Web Development, Data Analytics and
-                Business Analysis.
+                I have experience preparing BRDs and FRDs,
+                creating workflow documentation, coordinating
+                teams and supporting business decisions through
+                data analysis and reporting.
 
                 <br><br>
 
-                I believe in continuous learning, practical
-                experience and building solutions that
-                create meaningful impact.
+                My technical knowledge includes SQL, Excel,
+                Power BI, Python, HTML, CSS, JavaScript, PHP
+                and Node.js.
+
+                <br><br>
+
+                I am interested in opportunities across IT
+                Business Analysis, Business Operations,
+                Technical Coordination and Web Development.
             </p>
         </div>
+
     </div>
+
 </section>
 
 <!-- SKILLS -->
 
 <section id="skills">
+
     <span class="tag">WHAT I BRING</span>
-    <h2 class="heading">Technical & Professional Skills</h2>
+    <h2 class="heading">Skills & Expertise</h2>
 
     <p class="subtitle">
-        My current skill areas and technologies of interest.
+        A combination of business, analytical and technical skills.
     </p>
 
     <div class="skills-grid">
 
         <div class="card">
-            <h3>Web Development</h3>
-            <p>Website development and responsive design.</p>
+            <h3>Business Analysis</h3>
+            <p>Business requirements, processes and operational analysis.</p>
+
+            <div class="skill-list">
+                <span class="skill">BRD</span>
+                <span class="skill">FRD</span>
+                <span class="skill">Process Analysis</span>
+                <span class="skill">Use Cases</span>
+                <span class="skill">UAT</span>
+                <span class="skill">Documentation</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Data Analysis & Reporting</h3>
+            <p>Data handling, business reporting and performance monitoring.</p>
+
+            <div class="skill-list">
+                <span class="skill">MS Excel</span>
+                <span class="skill">SQL</span>
+                <span class="skill">Power BI</span>
+                <span class="skill">Data Interpretation</span>
+                <span class="skill">KPI Tracking</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Programming & Web</h3>
+            <p>Web technologies and basic technical implementation.</p>
+
             <div class="skill-list">
                 <span class="skill">HTML</span>
                 <span class="skill">CSS</span>
                 <span class="skill">JavaScript</span>
-                <span class="skill">Web Design</span>
-            </div>
-        </div>
-
-        <div class="card">
-            <h3>Data Analytics</h3>
-            <p>Data handling, analysis and reporting.</p>
-            <div class="skill-list">
-                <span class="skill">Excel</span>
-                <span class="skill">SQL</span>
                 <span class="skill">Python</span>
-                <span class="skill">Power BI</span>
+                <span class="skill">PHP</span>
+                <span class="skill">Node.js</span>
+                <span class="skill">MySQL</span>
             </div>
         </div>
 
         <div class="card">
-            <h3>Business Analysis</h3>
-            <p>Understanding business requirements and operations.</p>
+            <h3>Business & Professional Skills</h3>
+            <p>Stakeholder communication and cross-functional coordination.</p>
+
             <div class="skill-list">
-                <span class="skill">Documentation</span>
+                <span class="skill">Team Management</span>
+                <span class="skill">Client Communication</span>
                 <span class="skill">Reporting</span>
-                <span class="skill">CRM</span>
-                <span class="skill">Communication</span>
                 <span class="skill">Coordination</span>
+                <span class="skill">Problem Solving</span>
+                <span class="skill">Performance Tracking</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Technical Knowledge</h3>
+            <p>Additional tools and technical fundamentals.</p>
+
+            <div class="skill-list">
+                <span class="skill">API Fundamentals</span>
+                <span class="skill">Postman</span>
+                <span class="skill">Website Maintenance</span>
+                <span class="skill">Debugging</span>
             </div>
         </div>
 
     </div>
+
 </section>
 
 <!-- EXPERIENCE -->
 
-<section id="experience">
+<section class="experience" id="experience">
+
     <span class="tag">MY PROFESSIONAL JOURNEY</span>
-    <h2 class="heading">Experience</h2>
+    <h2 class="heading">Work Experience</h2>
 
     <p class="subtitle">
-        My professional experience has helped me develop
-        communication, coordination, business understanding
-        and problem-solving skills.
+        Professional experience across business analysis,
+        operations, web development and client coordination.
     </p>
 
     <div class="timeline">
 
-        <div class="timeline-item">
-            <h3>Business Development Executive</h3>
-            <p>Jarv Education | Current</p>
-            <p>
-                Current experience in business development
-                and client-facing responsibilities.
-            </p>
-        </div>
+        <!-- OTT VENTURES -->
 
         <div class="timeline-item">
+
             <h3>Business Analyst & Manager</h3>
-            <p>OTT Ventures LLP</p>
-            <p>
-                Professional experience in business and
-                management-related responsibilities.
-            </p>
+            <p class="company">OTT Ventures LLP</p>
+            <p class="date">May 2026 – November 2026</p>
+
+            <ul>
+                <li>Gathered and analysed business requirements from stakeholders and internal teams to understand business needs and project objectives.</li>
+
+                <li>Prepared Business Requirement Documents (BRD), Functional Requirement Documents (FRD) and supporting process documentation.</li>
+
+                <li>Analysed business data using SQL, MS Excel and Power BI to monitor performance, identify trends and support business decisions.</li>
+
+                <li>Created workflow diagrams, process flows and use cases to communicate business requirements and operational processes.</li>
+
+                <li>Coordinated with technical teams, management and stakeholders to translate business requirements into functional expectations.</li>
+
+                <li>Supported User Acceptance Testing (UAT) to validate developed features against business requirements and expected outcomes.</li>
+
+                <li>Monitored project progress, tracked deliverables and communicated updates to relevant stakeholders.</li>
+
+                <li>Managed and coordinated a 10-member team, including task allocation, performance monitoring and follow-ups.</li>
+
+                <li>Identified workflow gaps, operational challenges and opportunities for process improvement.</li>
+
+                <li>Maintained project documentation, business reports, performance records and requirement updates.</li>
+
+                <li>Participated in requirement discussions, project meetings and review sessions to ensure alignment between business and technical teams.</li>
+
+                <li>Coordinated business operations, client communication and internal execution to support organisational objectives.</li>
+            </ul>
+
         </div>
 
-        <div class="timeline-item">
-            <h3>Business Development Experience</h3>
-            <p>Grace Reality</p>
-            <p>
-                Experience in business development and
-                professional client communication.
-            </p>
-        </div>
+        <!-- GRACE REALITY -->
 
         <div class="timeline-item">
-            <h3>Web Development Internship</h3>
-            <p>Early Technical Experience</p>
-            <p>
-                Practical exposure to web development
-                and computer technology.
-            </p>
+
+            <h3>Business Development Executive</h3>
+            <p class="company">Grace Reality</p>
+            <p class="date">June 2024 – April 2026</p>
+
+            <ul>
+                <li>Identified prospective clients and supported client acquisition activities.</li>
+
+                <li>Understood client requirements and communicated relevant property offerings.</li>
+
+                <li>Maintained client interaction records, follow-ups and business opportunity information.</li>
+
+                <li>Coordinated with internal team members to support business activities and targets.</li>
+
+                <li>Tracked business development progress and prepared activity updates.</li>
+
+                <li>Communicated with clients and stakeholders to understand requirements and resolve queries.</li>
+            </ul>
+
+        </div>
+
+        <!-- COFA STUDIO -->
+
+        <div class="timeline-item">
+
+            <h3>Web Developer</h3>
+            <p class="company">COFA Studio</p>
+            <p class="date">May 2023 – June 2024</p>
+
+            <ul>
+                <li>Developed and maintained responsive web interfaces using HTML, CSS and JavaScript.</li>
+
+                <li>Worked on website functionality, debugging and user experience improvements.</li>
+
+                <li>Collaborated on implementing website requirements and frontend modifications.</li>
+
+                <li>Supported website maintenance and technical issue resolution.</li>
+
+                <li>Worked on improving website layouts and responsiveness.</li>
+            </ul>
+
+        </div>
+
+        <!-- GOLDEN DREAMS -->
+
+        <div class="timeline-item">
+
+            <h3>Web Developer Intern</h3>
+            <p class="company">Golden Dreams Software Company</p>
+            <p class="date">July 2022 – August 2022</p>
+
+            <ul>
+                <li>Developed and styled web pages using HTML and CSS.</li>
+
+                <li>Assisted with responsive layouts and website maintenance.</li>
+
+                <li>Supported frontend improvements and basic website testing.</li>
+
+                <li>Assisted in implementing design requirements.</li>
+            </ul>
+
         </div>
 
     </div>
+
 </section>
 
 <!-- PROJECTS -->
 
 <section class="projects" id="projects">
+
     <span class="tag">MY WORK</span>
-    <h2 class="heading">Projects & Case Studies</h2>
+    <h2 class="heading">Projects & Technical Experience</h2>
 
     <p class="subtitle">
-        A collection of practical projects demonstrating
-        my technical and analytical learning.
+        Selected academic, technical and freelance projects
+        demonstrating my experience with web technologies
+        and business requirements.
     </p>
 
     <div class="projects-grid">
 
-        <div class="card">
-            <span class="project-number">01 / WEB DEVELOPMENT</span>
-            <h3>Responsive Business Website</h3>
-            <p>
-                A responsive website project demonstrating
-                website structure, styling and user-friendly design.
-            </p>
-            <a href="#" class="project-link">Add GitHub Link →</a>
-        </div>
+        <!-- PROJECT 1 -->
 
         <div class="card">
-            <span class="project-number">02 / DATA ANALYTICS</span>
-            <h3>Business Intelligence Dashboard</h3>
+
+            <span class="project-number">01 / DATA MINING</span>
+
+            <h3>Offer Finder for Mall Using Data Mining</h3>
+
             <p>
-                A data analytics project using Excel and
-                Power BI to explore business performance
-                and visualise key metrics.
+                Developed a web application designed to help
+                shoppers discover mall offers, discounts and
+                promotions.
+
+                <br><br>
+
+                Focused on simplifying offer discovery and
+                reducing the time customers spend searching
+                for promotions.
+
+                <br><br>
+
+                Worked on a technology-based solution
+                addressing a practical customer requirement.
             </p>
-            <a href="#" class="project-link">Add Project Link →</a>
+
+            <span class="project-tech">PHP</span>
+            <span class="project-tech">MySQL</span>
+
+            <p class="project-status">Team Size: 4</p>
+
         </div>
 
-        <div class="card">
-            <span class="project-number">03 / SQL & PYTHON</span>
-            <h3>Customer Data Analysis</h3>
-            <p>
-                A learning project focused on data cleaning,
-                SQL queries and extracting useful insights.
-            </p>
-            <a href="#" class="project-link">Add Project Link →</a>
-        </div>
+        <!-- PROJECT 2 -->
 
         <div class="card">
-            <span class="project-number">04 / BUSINESS ANALYSIS</span>
-            <h3>Business Process Case Study</h3>
+
+            <span class="project-number">02 / WEB DEVELOPMENT</span>
+
+            <h3>Turf Booking System</h3>
+
             <p>
-                A case study exploring business requirements,
-                workflow documentation and process improvement.
+                Developed a web-based application for booking
+                sports turf time slots.
+
+                <br><br>
+
+                Focused on improving booking convenience
+                and displaying slot availability.
+
+                <br><br>
+
+                Designed the booking workflow to help prevent
+                double bookings and improve the reservation
+                process.
             </p>
-            <a href="#" class="project-link">Add Project Link →</a>
+
+            <span class="project-tech">HTML</span>
+            <span class="project-tech">CSS</span>
+            <span class="project-tech">JavaScript</span>
+            <span class="project-tech">PHP</span>
+            <span class="project-tech">MySQL</span>
+
+            <p class="project-status">Team Size: 2</p>
+
+        </div>
+
+        <!-- PROJECT 3 -->
+
+        <div class="card">
+
+            <span class="project-number">03 / FREELANCE PROJECT</span>
+
+            <h3>Amicrest Jewellers – E-commerce Website</h3>
+
+            <p>
+                Working on an e-commerce website to establish
+                the online presence of a Dubai-based jewellery
+                business.
+
+                <br><br>
+
+                Coordinating with the client to understand
+                business requirements, website objectives
+                and functional expectations.
+
+                <br><br>
+
+                Working on website structure, product
+                categorisation and the overall shopping
+                experience.
+
+                <br><br>
+
+                Planning product filtering, online payment
+                integration and customer enquiry channels.
+
+                <br><br>
+
+                Supporting responsive website development
+                aligned with client requirements and
+                business objectives.
+            </p>
+
+            <span class="project-tech">E-commerce</span>
+            <span class="project-tech">Web Development</span>
+            <span class="project-tech">Responsive Design</span>
+
+            <p class="project-status">
+                Client: Amicrest Jewellers, Dubai, UAE
+            </p>
+
+            <p class="project-status">Status: Ongoing</p>
+
         </div>
 
     </div>
 
-    <div class="notice">
-        Note: These are portfolio project briefs to complete
-        and document. Add actual project links and results
-        before presenting them as completed work.
-    </div>
 </section>
 
 <!-- EDUCATION -->
 
 <section class="education" id="education">
+
     <span class="tag">ACADEMIC BACKGROUND</span>
     <h2 class="heading">Education</h2>
 
     <div class="timeline">
+
         <div class="timeline-item">
-            <h3>Diploma in Computer Technology</h3>
-            <p>Completed | Mumbai University</p>
-            <p>
-                Three-year diploma programme with a foundation
-                in computer technology and engineering.
+
+            <h3>Computer Engineering</h3>
+
+            <p class="company">K K Wagh Polytechnic</p>
+
+            <p class="date">2020 – 2024</p>
+
+            <p class="subtitle">
+                Diploma-level technical education with
+                a foundation in computer engineering,
+                programming and web technologies.
             </p>
+
         </div>
+
     </div>
 
-    <p class="subtitle">
-        My highest completed qualification is my Diploma
-        in Computer Technology. I continue to develop my
-        professional capabilities through practical learning,
-        technical skills and independent projects.
-    </p>
 </section>
 
-<!-- CONTACT AND ENQUIRY -->
+<!-- CERTIFICATIONS -->
+
+<section class="certifications" id="certifications">
+
+    <span class="tag">CONTINUOUS LEARNING</span>
+    <h2 class="heading">Certifications</h2>
+
+    <div class="certifications-grid">
+
+        <div class="card">
+            <h3>Full Stack Developer Certification</h3>
+            <p>CodingSekhoo Training & Solution Pvt. Ltd.</p>
+        </div>
+
+        <div class="card">
+            <h3>Python Certification</h3>
+            <p>CodingSekhoo Training & Solution Pvt. Ltd.</p>
+        </div>
+
+        <div class="card">
+            <h3>C & C++ Certification</h3>
+            <p>TechnoKraft Training & Solution Pvt. Ltd.</p>
+        </div>
+
+        <div class="card">
+            <h3>Data Analyst and Data Science with AI</h3>
+            <p>TechnoKraft Training & Solution Pvt. Ltd.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
 
 <section class="contact" id="contact">
 
     <span class="tag">LET'S CONNECT</span>
+
     <h2 class="heading">Let's Work Together!</h2>
 
     <p>
-        I'm open to junior opportunities in Web Development,
-        Data Analytics, Business Analysis and other
-        technology-oriented roles.
+        Open to opportunities in IT Business Analysis,
+        Business Operations, Technical Coordination,
+        Data Analytics and Web Development.
     </p>
-
-    <!-- CONTACT DETAILS -->
 
     <div class="contact-details">
 
@@ -795,10 +1073,10 @@ footer {
 
         <div class="contact-item">
             <h3>Location</h3>
-            <a href="https://www.google.com/maps/search/?api=1&query=Thane%2C%20Mumbai%2C%20Maharashtra"
+            <a href="https://www.google.com/maps/search/?api=1&query=Thane%2C%20Maharashtra%2C%20India"
                target="_blank"
                rel="noopener noreferrer">
-                Thane, Mumbai, Maharashtra, India
+                Thane, Maharashtra, India
             </a>
         </div>
 
@@ -811,8 +1089,8 @@ footer {
         <h2 class="heading">Send Me an Enquiry</h2>
 
         <p class="form-description">
-            Have an opportunity, project or collaboration in mind?
-            Fill out the form and I'll get back to you.
+            Have a job opportunity, project or collaboration
+            in mind? Fill out the form and get in touch.
         </p>
 
         <form action="https://formsubmit.co/aditidhumal05@gmail.com"
@@ -826,11 +1104,8 @@ footer {
                    name="_template"
                    value="table">
 
-            <input type="hidden"
-                   name="_captcha"
-                   value="true">
-
             <label for="name">Full Name *</label>
+
             <input type="text"
                    id="name"
                    name="Name"
@@ -838,6 +1113,7 @@ footer {
                    required>
 
             <label for="email">Email Address *</label>
+
             <input type="email"
                    id="email"
                    name="Email"
@@ -845,23 +1121,29 @@ footer {
                    required>
 
             <label for="phone">Phone Number</label>
+
             <input type="tel"
                    id="phone"
                    name="Phone"
                    placeholder="Enter your phone number">
 
             <label for="enquiry">Enquiry Type *</label>
+
             <select id="enquiry" name="Enquiry Type" required>
+
                 <option value="">Select enquiry type</option>
                 <option value="Job Opportunity">Job Opportunity</option>
+                <option value="Business Analyst Opportunity">Business Analyst Opportunity</option>
                 <option value="Web Development Project">Web Development Project</option>
                 <option value="Data Analytics">Data Analytics</option>
-                <option value="Business Analysis">Business Analysis</option>
+                <option value="Technical Coordination">Technical Coordination</option>
                 <option value="Collaboration">Collaboration</option>
                 <option value="Other">Other</option>
+
             </select>
 
             <label for="message">Your Message *</label>
+
             <textarea id="message"
                       name="Message"
                       rows="5"
@@ -873,13 +1155,13 @@ footer {
             </button>
 
             <p class="form-note">
-                Your information will be used to respond to your enquiry.
+                Your information will be used to respond
+                to your enquiry.
             </p>
 
         </form>
-    </div>
 
-    <!-- QUICK CONTACT BUTTONS -->
+    </div>
 
     <div class="buttons" style="justify-content:center;">
 
