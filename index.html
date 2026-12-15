@@ -1,520 +1,493 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Aditi Dhumal | IT Business Analyst & Full Stack Developer</title>
-<meta name="description" content="Professional portfolio of Aditi Dhumal covering IT Business Analysis, Full Stack Development, AI, Data Analytics and Technical Projects.">
+<title>Aditi Dhumal | Professional Portfolio</title>
+<meta name="description" content="Aditi Dhumal's portfolio in technology, business analysis, full stack development, AI and creative design.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
 <style>
 :root {
-    --pink: #e9a9bd;
-    --dark-pink: #bd718e;
-    --light-pink: #fff1f5;
-    --cream: #fffaf9;
-    --text: #453640;
-    --muted: #85727e;
-    --white: #ffffff;
-    --border: #f2dce5;
+--pink:#e9a9bd;
+--dark-pink:#bd718e;
+--light-pink:#fff1f5;
+--cream:#fffaf9;
+--text:#453640;
+--muted:#85727e;
+--border:#f2dce5;
 }
 
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
 }
 
 body {
-    font-family: 'DM Sans', sans-serif;
-    background: var(--cream);
-    color: var(--text);
-    line-height: 1.7;
+font-family:'DM Sans',sans-serif;
+background:var(--cream);
+color:var(--text);
+line-height:1.7;
 }
 
 nav {
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    background: rgba(255,250,249,.97);
-    backdrop-filter: blur(12px);
-    padding: 18px 8%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-bottom: 1px solid var(--border);
+position:sticky;
+top:0;
+z-index:100;
+background:rgba(255,250,249,.97);
+backdrop-filter:blur(12px);
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-bottom:1px solid var(--border);
 }
 
 .logo {
-    font-family: 'Playfair Display', serif;
-    font-size: 25px;
-    color: var(--dark-pink);
-    font-weight: bold;
+font-family:'Playfair Display',serif;
+font-size:25px;
+color:var(--dark-pink);
+font-weight:bold;
 }
 
 nav ul {
-    display: flex;
-    gap: 18px;
-    list-style: none;
-    flex-wrap: wrap;
+display:flex;
+gap:17px;
+list-style:none;
+flex-wrap:wrap;
 }
 
 nav a {
-    text-decoration: none;
-    color: var(--text);
-    font-size: 13px;
-    font-weight: 600;
+text-decoration:none;
+color:var(--text);
+font-size:13px;
+font-weight:600;
 }
 
 nav a:hover {
-    color: var(--dark-pink);
+color:var(--dark-pink);
 }
 
 section {
-    padding: 85px 10%;
-    scroll-margin-top: 85px;
-}
-
-.hero {
-    min-height: 85vh;
-    display: grid;
-    grid-template-columns: 1.3fr .7fr;
-    gap: 45px;
-    align-items: center;
-    background: linear-gradient(135deg, #fff1f5, #fffaf9, #f9e2eb);
+padding:85px 10%;
+scroll-margin-top:85px;
 }
 
 .tag {
-    color: var(--dark-pink);
-    font-weight: 700;
-    letter-spacing: 2px;
-    font-size: 12px;
-    text-transform: uppercase;
-}
-
-.hero h1 {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(42px, 6vw, 70px);
-    line-height: 1.15;
-    margin: 20px 0;
-}
-
-.hero h1 span {
-    color: var(--dark-pink);
-}
-
-.hero p {
-    max-width: 680px;
-    color: var(--muted);
-    font-size: 16px;
-}
-
-.hero-photo {
-    display: flex;
-    justify-content: center;
-}
-
-.hero-photo img {
-    width: 100%;
-    max-width: 340px;
-    height: 390px;
-    object-fit: cover;
-    object-position: center;
-    border-radius: 45% 45% 20px 20px;
-    border: 7px solid white;
-    box-shadow: 0 15px 40px rgba(180,110,140,.18);
-}
-
-.buttons {
-    display: flex;
-    gap: 14px;
-    flex-wrap: wrap;
-    margin-top: 28px;
-}
-
-.btn {
-    display: inline-block;
-    padding: 12px 24px;
-    border-radius: 30px;
-    text-decoration: none;
-    background: var(--dark-pink);
-    color: white;
-    font-weight: 600;
-    transition: .3s;
-    border: 1px solid var(--dark-pink);
-}
-
-.btn:hover {
-    transform: translateY(-3px);
-    background: #a95676;
-}
-
-.btn-outline {
-    background: transparent;
-    color: var(--dark-pink);
+color:var(--dark-pink);
+font-weight:700;
+letter-spacing:2px;
+font-size:12px;
+text-transform:uppercase;
 }
 
 .heading {
-    font-family: 'Playfair Display', serif;
-    font-size: 40px;
-    margin: 10px 0 22px;
+font-family:'Playfair Display',serif;
+font-size:40px;
+margin:10px 0 22px;
 }
 
 .subtitle {
-    color: var(--muted);
-    max-width: 850px;
+color:var(--muted);
+max-width:850px;
 }
 
-.about {
-    background: white;
+.hero {
+min-height:85vh;
+display:grid;
+grid-template-columns:1.3fr .7fr;
+gap:45px;
+align-items:center;
+background:linear-gradient(135deg,#fff1f5,#fffaf9,#f9e2eb);
+}
+
+.hero h1 {
+font-family:'Playfair Display',serif;
+font-size:clamp(42px,6vw,70px);
+line-height:1.15;
+margin:20px 0;
+}
+
+.hero h1 span {
+color:var(--dark-pink);
+}
+
+.hero p {
+max-width:680px;
+color:var(--muted);
+font-size:16px;
+}
+
+.hero-photo {
+display:flex;
+justify-content:center;
+}
+
+.hero-photo img {
+width:100%;
+max-width:340px;
+height:390px;
+object-fit:cover;
+border-radius:45% 45% 20px 20px;
+border:7px solid white;
+box-shadow:0 15px 40px rgba(180,110,140,.18);
+}
+
+.buttons {
+display:flex;
+gap:14px;
+flex-wrap:wrap;
+margin-top:28px;
+}
+
+.btn {
+display:inline-block;
+padding:12px 24px;
+border-radius:30px;
+text-decoration:none;
+background:var(--dark-pink);
+color:white;
+font-weight:600;
+transition:.3s;
+border:1px solid var(--dark-pink);
+cursor:pointer;
+}
+
+.btn:hover {
+transform:translateY(-3px);
+background:#a95676;
+}
+
+.btn-outline {
+background:transparent;
+color:var(--dark-pink);
+}
+
+.about,.experience,.education {
+background:white;
 }
 
 .about-content {
-    display: grid;
-    grid-template-columns: .7fr 1.3fr;
-    gap: 45px;
-    align-items: center;
+display:grid;
+grid-template-columns:.7fr 1.3fr;
+gap:45px;
+align-items:center;
 }
 
 .about-photo img {
-    width: 100%;
-    max-width: 280px;
-    height: 330px;
-    object-fit: cover;
-    border-radius: 22px;
-    border: 6px solid var(--light-pink);
-    box-shadow: 0 10px 30px rgba(180,110,140,.12);
+width:100%;
+max-width:280px;
+height:330px;
+object-fit:cover;
+border-radius:22px;
+border:6px solid var(--light-pink);
 }
 
-.skills-section {
-    background: var(--cream);
+.skills-section,.certifications {
+background:var(--cream);
 }
 
-.skills-grid,
-.projects-grid,
-.certifications-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 22px;
-    margin-top: 35px;
+.skills-grid,.projects-grid,.certifications-grid {
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:22px;
+margin-top:35px;
 }
 
 .card {
-    background: white;
-    padding: 26px;
-    border-radius: 18px;
-    border: 1px solid var(--border);
-    box-shadow: 0 8px 25px rgba(180,110,140,.06);
-    transition: .3s;
+background:white;
+padding:26px;
+border-radius:18px;
+border:1px solid var(--border);
+box-shadow:0 8px 25px rgba(180,110,140,.06);
+transition:.3s;
 }
 
 .card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 12px 30px rgba(180,110,140,.13);
+transform:translateY(-5px);
+box-shadow:0 12px 30px rgba(180,110,140,.13);
 }
 
 .card h3 {
-    font-family: 'Playfair Display', serif;
-    font-size: 21px;
-    margin-bottom: 12px;
-    color: var(--dark-pink);
+font-family:'Playfair Display',serif;
+font-size:21px;
+margin-bottom:12px;
+color:var(--dark-pink);
 }
 
 .card p {
-    color: var(--muted);
-    font-size: 14px;
+color:var(--muted);
+font-size:14px;
 }
 
 .skill-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 9px;
-    margin-top: 20px;
+display:flex;
+flex-wrap:wrap;
+gap:9px;
+margin-top:20px;
 }
 
 .skill {
-    background: var(--light-pink);
-    color: #a85f7b;
-    padding: 7px 13px;
-    border-radius: 25px;
-    font-size: 12px;
-    font-weight: 600;
-}
-
-.experience {
-    background: white;
+background:var(--light-pink);
+color:#a85f7b;
+padding:7px 13px;
+border-radius:25px;
+font-size:12px;
+font-weight:600;
 }
 
 .timeline {
-    border-left: 2px solid var(--pink);
-    padding-left: 25px;
-    margin-top: 35px;
+border-left:2px solid var(--pink);
+padding-left:25px;
+margin-top:35px;
 }
 
 .timeline-item {
-    margin-bottom: 35px;
-    position: relative;
+margin-bottom:35px;
+position:relative;
 }
 
 .timeline-item::before {
-    content: "";
-    width: 12px;
-    height: 12px;
-    background: var(--dark-pink);
-    border-radius: 50%;
-    position: absolute;
-    left: -32px;
-    top: 8px;
+content:"";
+width:12px;
+height:12px;
+background:var(--dark-pink);
+border-radius:50%;
+position:absolute;
+left:-32px;
+top:8px;
 }
 
 .timeline-item h3 {
-    color: var(--dark-pink);
-    font-size: 20px;
+color:var(--dark-pink);
+font-size:20px;
 }
 
 .company {
-    font-weight: 700;
-    color: var(--text);
-    font-size: 14px;
+font-weight:700;
+color:var(--text);
+font-size:14px;
 }
 
 .date {
-    color: var(--muted);
-    font-size: 13px;
+color:var(--muted);
+font-size:13px;
 }
 
 .timeline-item ul {
-    padding-left: 20px;
-    margin-top: 12px;
-    color: var(--muted);
-    font-size: 14px;
+padding-left:20px;
+margin-top:12px;
+color:var(--muted);
+font-size:14px;
 }
 
 .timeline-item li {
-    margin-bottom: 7px;
+margin-bottom:7px;
 }
 
 .projects {
-    background: var(--light-pink);
+background:var(--light-pink);
 }
 
 .project-number {
-    font-size: 12px;
-    color: var(--dark-pink);
-    font-weight: bold;
-    letter-spacing: 2px;
+font-size:12px;
+color:var(--dark-pink);
+font-weight:bold;
+letter-spacing:2px;
 }
 
 .project-tech {
-    display: inline-block;
-    background: var(--light-pink);
-    color: #a85f7b;
-    padding: 6px 11px;
-    border-radius: 20px;
-    font-size: 11px;
-    font-weight: 600;
-    margin: 12px 3px 0 0;
+display:inline-block;
+background:var(--light-pink);
+color:#a85f7b;
+padding:6px 11px;
+border-radius:20px;
+font-size:11px;
+font-weight:600;
+margin:12px 3px 0 0;
 }
 
 .project-status {
-    display: block;
-    font-size: 12px;
-    color: var(--dark-pink);
-    font-weight: 700;
-    margin-top: 12px;
-}
-
-.education {
-    background: white;
-}
-
-.certifications {
-    background: var(--cream);
-}
-
-.certifications-grid .card {
-    padding: 22px;
+display:block;
+font-size:12px;
+color:var(--dark-pink);
+font-weight:700;
+margin-top:12px;
 }
 
 .contact {
-    text-align: center;
-    background: linear-gradient(135deg, #fff1f5, #f9e2eb);
+text-align:center;
+background:linear-gradient(135deg,#fff1f5,#f9e2eb);
 }
 
-.contact > p {
-    color: var(--muted);
-    margin-bottom: 18px;
+.contact>p {
+color:var(--muted);
+margin-bottom:18px;
 }
 
 .contact-details {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 15px;
-    margin-top: 35px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:15px;
+margin-top:35px;
 }
 
 .contact-item {
-    background: white;
-    border: 1px solid var(--border);
-    border-radius: 15px;
-    padding: 20px;
-    overflow-wrap: anywhere;
+background:white;
+border:1px solid var(--border);
+border-radius:15px;
+padding:20px;
+overflow-wrap:anywhere;
 }
 
 .contact-item h3 {
-    color: var(--dark-pink);
-    font-family: 'Playfair Display', serif;
-    margin-bottom: 8px;
+color:var(--dark-pink);
+font-family:'Playfair Display',serif;
+margin-bottom:8px;
 }
 
 .contact-item a {
-    color: var(--muted);
-    text-decoration: none;
-    font-size: 14px;
+color:var(--muted);
+text-decoration:none;
+font-size:14px;
 }
 
 .contact-item a:hover {
-    color: var(--dark-pink);
-    text-decoration: underline;
+color:var(--dark-pink);
+text-decoration:underline;
 }
 
-/* ENQUIRY FORM */
-
 .enquiry-form {
-    max-width: 650px;
-    margin: 55px auto 0;
-    padding: 35px;
-    background: white;
-    border: 1px solid var(--border);
-    border-radius: 20px;
-    box-shadow: 0 10px 30px rgba(180,110,140,.10);
-    text-align: left;
+max-width:650px;
+margin:55px auto 0;
+padding:35px;
+background:white;
+border:1px solid var(--border);
+border-radius:20px;
+box-shadow:0 10px 30px rgba(180,110,140,.10);
+text-align:left;
 }
 
 .enquiry-form .heading {
-    text-align: center;
-    font-size: 32px;
+text-align:center;
+font-size:32px;
 }
 
 .form-description {
-    text-align: center;
-    color: var(--muted);
-    margin-bottom: 25px;
+text-align:center;
+color:var(--muted);
+margin-bottom:25px;
 }
 
 .enquiry-form label {
-    display: block;
-    margin: 14px 0 5px;
-    font-weight: 600;
-    font-size: 13px;
+display:block;
+margin:14px 0 5px;
+font-weight:600;
+font-size:13px;
 }
 
 .enquiry-form input,
 .enquiry-form select,
 .enquiry-form textarea {
-    width: 100%;
-    padding: 14px;
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    font-family: inherit;
-    font-size: 14px;
-    background: var(--cream);
-    color: var(--text);
-    outline: none;
+width:100%;
+padding:14px;
+border:1px solid var(--border);
+border-radius:10px;
+font-family:inherit;
+font-size:14px;
+background:var(--cream);
+color:var(--text);
+outline:none;
 }
 
 .enquiry-form input:focus,
 .enquiry-form select:focus,
 .enquiry-form textarea:focus {
-    border-color: var(--dark-pink);
-    box-shadow: 0 0 0 3px rgba(189,113,142,.10);
+border-color:var(--dark-pink);
 }
 
 .enquiry-form textarea {
-    resize: vertical;
+resize:vertical;
 }
 
 .enquiry-form button {
-    width: 100%;
-    margin-top: 20px;
-    cursor: pointer;
-    font-family: inherit;
-    font-size: 15px;
+width:100%;
+margin-top:20px;
+font-family:inherit;
+font-size:15px;
 }
 
 .form-note {
-    text-align: center;
-    color: var(--muted);
-    font-size: 12px;
-    margin-top: 15px;
+text-align:center;
+color:var(--muted);
+font-size:12px;
+margin-top:15px;
 }
 
 footer {
-    text-align: center;
-    padding: 25px;
-    background: white;
-    color: var(--muted);
-    font-size: 13px;
+text-align:center;
+padding:25px;
+background:white;
+color:var(--muted);
+font-size:13px;
 }
 
-@media(max-width: 760px) {
-    nav {
-        flex-direction: column;
-        gap: 12px;
-    }
+@media(max-width:760px) {
+nav {
+flex-direction:column;
+gap:12px;
+}
 
-    nav ul {
-        justify-content: center;
-        gap: 12px;
-    }
+nav ul {
+justify-content:center;
+gap:12px;
+}
 
-    nav a {
-        font-size: 11px;
-    }
+nav a {
+font-size:11px;
+}
 
-    section {
-        padding: 60px 7%;
-    }
+section {
+padding:60px 7%;
+}
 
-    .hero {
-        grid-template-columns: 1fr;
-        text-align: center;
-    }
+.hero {
+grid-template-columns:1fr;
+text-align:center;
+}
 
-    .hero p {
-        margin: auto;
-    }
+.hero p {
+margin:auto;
+}
 
-    .hero .buttons {
-        justify-content: center;
-    }
+.hero .buttons {
+justify-content:center;
+}
 
-    .hero-photo img {
-        max-width: 270px;
-        height: 320px;
-    }
+.hero-photo img {
+max-width:270px;
+height:320px;
+}
 
-    .about-content {
-        grid-template-columns: 1fr;
-    }
+.about-content {
+grid-template-columns:1fr;
+}
 
-    .about-photo {
-        text-align: center;
-    }
+.about-photo {
+text-align:center;
+}
 
-    .heading {
-        font-size: 32px;
-    }
+.heading {
+font-size:32px;
+}
 
-    .enquiry-form {
-        padding: 22px;
-    }
+.enquiry-form {
+padding:22px;
+}
 }
 </style>
 </head>
@@ -524,605 +497,577 @@ footer {
 <!-- NAVIGATION -->
 
 <nav>
-    <div class="logo">ADITI.</div>
-    <ul>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#certifications">Certifications</a></li>
-        <li><a href="#contact">Contact</a></li>
-    </ul>
+<div class="logo">ADITI.</div>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#certifications">Certifications</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
 </nav>
 
 <!-- HOME -->
 
 <section class="hero" id="home">
-    <div>
-        <span class="tag">// TECHNOLOGY • BUSINESS • AI</span>
+<div>
+<span class="tag">// TECHNOLOGY • BUSINESS • AI • DESIGN</span>
+<h1>Hello, I'm <span>Aditi Dhumal.</span></h1>
 
-        <h1>Hello, I'm <span>Aditi Dhumal.</span></h1>
+<p>
+Business and technology professional with 3.9 years of
+combined experience across business analysis, operations,
+web development, client management, team coordination
+and performance tracking.
 
-        <p>
-            Business and technology professional with 3.9 years
-            of combined experience across business analysis,
-            operations, web development, client management,
-            team coordination and performance tracking.
+Passionate about technology, artificial intelligence,
+data analytics and creative digital experiences.
+</p>
 
-            Passionate about technology, data, artificial
-            intelligence and building practical digital solutions.
-        </p>
+<div class="buttons">
+<a href="#projects" class="btn">Explore My Work</a>
+<a href="#contact" class="btn btn-outline">Let's Connect</a>
+</div>
+</div>
 
-        <div class="buttons">
-            <a href="#projects" class="btn">Explore My Work</a>
-            <a href="#contact" class="btn btn-outline">Let's Connect</a>
-        </div>
-    </div>
-
-    <div class="hero-photo">
-        <img src="AD.jpeg" alt="Aditi Dhumal">
-    </div>
+<div class="hero-photo">
+<img src="AD.jpeg" alt="Aditi Dhumal">
+</div>
 </section>
 
 <!-- ABOUT -->
 
 <section class="about" id="about">
-    <span class="tag">GET TO KNOW ME</span>
-    <h2 class="heading">About Me</h2>
+<span class="tag">GET TO KNOW ME</span>
+<h2 class="heading">About Me</h2>
 
-    <div class="about-content">
-        <div class="about-photo">
-            <img src="AD.jpeg" alt="Aditi Dhumal professional portrait">
-        </div>
+<div class="about-content">
+<div class="about-photo">
+<img src="AD.jpeg" alt="Aditi Dhumal professional portrait">
+</div>
 
-        <div>
-            <p class="subtitle">
-                I'm Aditi Dhumal, a business and technology
-                professional with an academic background
-                in Computer Engineering and experience across
-                business analysis, business operations and
-                web development.
+<div>
+<p class="subtitle">
+I'm Aditi Dhumal, a business and technology professional
+with an academic background in Computer Engineering
+and experience across business analysis, business
+operations and web development.
 
-                <br><br>
+<br><br>
 
-                My professional journey includes working on
-                business requirements, documentation, operational
-                performance, stakeholder coordination, client
-                management and technical projects.
+My professional journey includes business requirements,
+documentation, operational performance, stakeholder
+coordination, client management and technical projects.
 
-                <br><br>
+<br><br>
 
-                I have experience preparing BRDs and FRDs,
-                creating workflow documentation, coordinating
-                teams and supporting business decisions through
-                data analysis and reporting.
+I have experience preparing BRDs and FRDs, creating
+workflow documentation, coordinating teams and
+supporting business decisions through data analysis.
 
-                <br><br>
+<br><br>
 
-                My technical interests include Full Stack
-                Development, Artificial Intelligence, Prompt
-                Engineering, Data Analytics and Business Analysis.
+My interests include Full Stack Development,
+Artificial Intelligence, Prompt Engineering,
+Data Analytics, Graphic Design and Business Analysis.
 
-                <br><br>
+<br><br>
 
-                I enjoy learning new technologies and combining
-                technical understanding with business thinking
-                to solve real-world problems.
-            </p>
-        </div>
-    </div>
+I enjoy learning new technologies and combining
+technical understanding with business thinking
+to solve practical problems.
+</p>
+</div>
+</div>
 </section>
 
-<!-- ALL TECHNICAL SKILLS IN ONE CARD -->
+<!-- SKILLS -->
 
 <section class="skills-section" id="skills">
+<span class="tag">MY TECHNICAL TOOLKIT</span>
+<h2 class="heading">Skills & Expertise</h2>
 
-    <span class="tag">MY TECHNICAL TOOLKIT</span>
-    <h2 class="heading">Full Stack Development, AI & Technical Expertise</h2>
+<p class="subtitle">
+Explore my technical, AI, analytical, creative and
+business skills, organized by specialization.
+</p>
 
-    <p class="subtitle">
-        A combined collection of programming languages,
-        development frameworks, databases, AI concepts,
-        analytical tools and professional technologies.
-    </p>
+<div class="skills-grid">
 
-    <div class="skills-grid">
+<div class="card">
+<h3>Frontend Development</h3>
+<p>Building responsive user interfaces and web experiences.</p>
+<div class="skill-list">
+<span class="skill">HTML5</span>
+<span class="skill">CSS3</span>
+<span class="skill">JavaScript</span>
+<span class="skill">React.js</span>
+<span class="skill">Responsive Design</span>
+</div>
+</div>
 
-        <div class="card">
+<div class="card">
+<h3>Backend Development</h3>
+<p>Server-side development and application functionality.</p>
+<div class="skill-list">
+<span class="skill">Node.js</span>
+<span class="skill">Express.js</span>
+<span class="skill">PHP</span>
+<span class="skill">Java</span>
+<span class="skill">REST APIs</span>
+</div>
+</div>
 
-            <h3>Full Stack Development, Programming, AI & Analytics</h3>
+<div class="card">
+<h3>Programming Languages</h3>
+<p>Programming fundamentals and application development.</p>
+<div class="skill-list">
+<span class="skill">JavaScript</span>
+<span class="skill">Python</span>
+<span class="skill">Java</span>
+<span class="skill">C</span>
+<span class="skill">C++</span>
+<span class="skill">PHP</span>
+</div>
+</div>
 
-            <p>
-                Technical knowledge and skill areas across
-                frontend and backend development, databases,
-                programming, artificial intelligence,
-                data analytics and development tools.
-            </p>
+<div class="card">
+<h3>Databases & Data Management</h3>
+<p>Database fundamentals and structured data management.</p>
+<div class="skill-list">
+<span class="skill">MongoDB</span>
+<span class="skill">MySQL</span>
+<span class="skill">SQL</span>
+<span class="skill">Database Management</span>
+</div>
+</div>
 
-            <div class="skill-list">
+<div class="card">
+<h3>Artificial Intelligence & Generative AI</h3>
+<p>AI concepts, prompt development and model evaluation.</p>
+<div class="skill-list">
+<span class="skill">Artificial Intelligence</span>
+<span class="skill">Generative AI</span>
+<span class="skill">Prompt Engineering</span>
+<span class="skill">AI Tools</span>
+<span class="skill">AI Evaluation</span>
+<span class="skill">RLHF</span>
+<span class="skill">AI Fundamentals</span>
+</div>
+</div>
 
-                <!-- FRONTEND -->
-                <span class="skill">HTML5</span>
-                <span class="skill">CSS3</span>
-                <span class="skill">JavaScript</span>
-                <span class="skill">React.js</span>
-                <span class="skill">Responsive Web Design</span>
+<div class="card">
+<h3>Data Analytics & Visualization</h3>
+<p>Data analysis, interpretation and business reporting.</p>
+<div class="skill-list">
+<span class="skill">MS Excel</span>
+<span class="skill">Power BI</span>
+<span class="skill">SQL</span>
+<span class="skill">Data Analysis</span>
+<span class="skill">Data Interpretation</span>
+<span class="skill">Reporting</span>
+</div>
+</div>
 
-                <!-- BACKEND -->
-                <span class="skill">Node.js</span>
-                <span class="skill">Express.js</span>
-                <span class="skill">PHP</span>
-                <span class="skill">Java</span>
+<div class="card">
+<h3>Developer Tools & Technologies</h3>
+<p>Tools used for development, testing and collaboration.</p>
+<div class="skill-list">
+<span class="skill">Git</span>
+<span class="skill">GitHub</span>
+<span class="skill">VS Code</span>
+<span class="skill">Postman</span>
+<span class="skill">API Fundamentals</span>
+<span class="skill">Debugging</span>
+</div>
+</div>
 
-                <!-- PROGRAMMING -->
-                <span class="skill">Python</span>
-                <span class="skill">C</span>
-                <span class="skill">C++</span>
+<!-- GRAPHIC DESIGN TOOLS -->
 
-                <!-- DATABASE -->
-                <span class="skill">MongoDB</span>
-                <span class="skill">MySQL</span>
-                <span class="skill">SQL</span>
-                <span class="skill">Database Management</span>
+<div class="card">
+<h3>Graphic Design & Creative Tools</h3>
+<p>Visual design, digital graphics, creative content,
+presentations and branding.</p>
+<div class="skill-list">
+<span class="skill">Canva</span>
+<span class="skill">Adobe Photoshop</span>
+<span class="skill">Adobe Illustrator</span>
+<span class="skill">Adobe Express</span>
+<span class="skill">Figma</span>
+<span class="skill">UI/UX Design</span>
+<span class="skill">Presentation Design</span>
+<span class="skill">Social Media Graphics</span>
+<span class="skill">Branding</span>
+<span class="skill">Visual Content Creation</span>
+</div>
+</div>
 
-                <!-- TOOLS -->
-                <span class="skill">Git</span>
-                <span class="skill">GitHub</span>
-                <span class="skill">VS Code</span>
-                <span class="skill">Postman</span>
-                <span class="skill">REST APIs</span>
-                <span class="skill">API Fundamentals</span>
+<div class="card">
+<h3>Business Analysis & Operations</h3>
+<p>Business requirements, documentation and coordination.</p>
+<div class="skill-list">
+<span class="skill">Business Analysis</span>
+<span class="skill">BRD</span>
+<span class="skill">FRD</span>
+<span class="skill">UAT</span>
+<span class="skill">Workflow Documentation</span>
+<span class="skill">Stakeholder Coordination</span>
+<span class="skill">Team Management</span>
+<span class="skill">Performance Tracking</span>
+</div>
+</div>
 
-                <!-- AI -->
-                <span class="skill">Artificial Intelligence</span>
-                <span class="skill">Generative AI</span>
-                <span class="skill">Prompt Engineering</span>
-                <span class="skill">AI Tools</span>
-                <span class="skill">AI Evaluation</span>
-                <span class="skill">RLHF</span>
-                <span class="skill">AI Fundamentals</span>
-
-                <!-- ANALYTICS -->
-                <span class="skill">MS Excel</span>
-                <span class="skill">Power BI</span>
-                <span class="skill">Data Analysis</span>
-                <span class="skill">Data Interpretation</span>
-                <span class="skill">Reporting</span>
-
-                <!-- BUSINESS ANALYSIS -->
-                <span class="skill">Business Analysis</span>
-                <span class="skill">BRD</span>
-                <span class="skill">FRD</span>
-                <span class="skill">UAT</span>
-                <span class="skill">Workflow Documentation</span>
-                <span class="skill">Stakeholder Coordination</span>
-                <span class="skill">Team Management</span>
-
-            </div>
-        </div>
-
-    </div>
-
+</div>
 </section>
 
 <!-- EXPERIENCE -->
 
 <section class="experience" id="experience">
+<span class="tag">MY PROFESSIONAL JOURNEY</span>
+<h2 class="heading">Work Experience</h2>
 
-    <span class="tag">MY PROFESSIONAL JOURNEY</span>
-    <h2 class="heading">Work Experience</h2>
+<p class="subtitle">
+Professional experience across business analysis,
+operations, web development and client coordination.
+</p>
 
-    <p class="subtitle">
-        Professional experience across business analysis,
-        operations, web development and client coordination.
-    </p>
+<div class="timeline">
 
-    <div class="timeline">
+<div class="timeline-item">
+<h3>Business Analyst & Manager</h3>
+<p class="company">OTT Ventures LLP</p>
+<p class="date">May 2026 – November 2026</p>
+<ul>
+<li>Gathered and analysed business requirements from stakeholders and internal teams.</li>
+<li>Prepared Business Requirement Documents (BRD), Functional Requirement Documents (FRD) and process documentation.</li>
+<li>Analysed business data using SQL, Excel and Power BI.</li>
+<li>Created workflow diagrams, process flows and use cases.</li>
+<li>Coordinated with technical teams, management and stakeholders.</li>
+<li>Supported User Acceptance Testing (UAT).</li>
+<li>Monitored project progress and deliverables.</li>
+<li>Managed and coordinated a 10-member team.</li>
+<li>Identified workflow gaps and process improvement opportunities.</li>
+<li>Maintained project documentation and business reports.</li>
+<li>Participated in requirement discussions and review sessions.</li>
+<li>Coordinated business operations and internal execution.</li>
+</ul>
+</div>
 
-        <div class="timeline-item">
-            <h3>Business Analyst & Manager</h3>
-            <p class="company">OTT Ventures LLP</p>
-            <p class="date">May 2026 – November 2026</p>
+<div class="timeline-item">
+<h3>Business Development Executive</h3>
+<p class="company">Grace Reality</p>
+<p class="date">June 2024 – April 2026</p>
+<ul>
+<li>Identified prospective clients and supported client acquisition.</li>
+<li>Understood client requirements and communicated property offerings.</li>
+<li>Maintained client records and follow-ups.</li>
+<li>Coordinated with internal team members.</li>
+<li>Tracked business development progress and prepared updates.</li>
+<li>Communicated with clients and stakeholders to resolve queries.</li>
+</ul>
+</div>
 
-            <ul>
-                <li>Gathered and analysed business requirements from stakeholders and internal teams.</li>
-                <li>Prepared Business Requirement Documents (BRD), Functional Requirement Documents (FRD) and supporting process documentation.</li>
-                <li>Analysed business data using SQL, MS Excel and Power BI to monitor performance and identify trends.</li>
-                <li>Created workflow diagrams, process flows and use cases.</li>
-                <li>Coordinated with technical teams, management and stakeholders to translate requirements into functional expectations.</li>
-                <li>Supported User Acceptance Testing (UAT).</li>
-                <li>Monitored project progress and tracked deliverables.</li>
-                <li>Managed and coordinated a 10-member team, including task allocation and performance monitoring.</li>
-                <li>Identified workflow gaps and process improvement opportunities.</li>
-                <li>Maintained project documentation, business reports and performance records.</li>
-                <li>Participated in requirement discussions, project meetings and review sessions.</li>
-                <li>Coordinated business operations, client communication and internal execution.</li>
-            </ul>
-        </div>
+<div class="timeline-item">
+<h3>Web Developer</h3>
+<p class="company">COFA Studio</p>
+<p class="date">May 2023 – June 2024</p>
+<ul>
+<li>Developed and maintained responsive web interfaces using HTML, CSS and JavaScript.</li>
+<li>Worked on website functionality, debugging and user experience improvements.</li>
+<li>Implemented frontend modifications.</li>
+<li>Supported website maintenance and technical issue resolution.</li>
+<li>Improved website layouts and responsiveness.</li>
+</ul>
+</div>
 
-        <div class="timeline-item">
-            <h3>Business Development Executive</h3>
-            <p class="company">Grace Reality</p>
-            <p class="date">June 2024 – April 2026</p>
+<div class="timeline-item">
+<h3>Web Developer Intern</h3>
+<p class="company">Golden Dreams Software Company</p>
+<p class="date">July 2022 – August 2022</p>
+<ul>
+<li>Developed and styled web pages using HTML and CSS.</li>
+<li>Assisted with responsive layouts and website maintenance.</li>
+<li>Supported frontend improvements and basic website testing.</li>
+<li>Assisted in implementing design requirements.</li>
+</ul>
+</div>
 
-            <ul>
-                <li>Identified prospective clients and supported client acquisition activities.</li>
-                <li>Understood client requirements and communicated relevant property offerings.</li>
-                <li>Maintained client interaction records, follow-ups and business opportunity information.</li>
-                <li>Coordinated with internal team members to support business activities and targets.</li>
-                <li>Tracked business development progress and prepared activity updates.</li>
-                <li>Communicated with clients and stakeholders to understand requirements and resolve queries.</li>
-            </ul>
-        </div>
-
-        <div class="timeline-item">
-            <h3>Web Developer</h3>
-            <p class="company">COFA Studio</p>
-            <p class="date">May 2023 – June 2024</p>
-
-            <ul>
-                <li>Developed and maintained responsive web interfaces using HTML, CSS and JavaScript.</li>
-                <li>Worked on website functionality, debugging and user experience improvements.</li>
-                <li>Collaborated on implementing website requirements and frontend modifications.</li>
-                <li>Supported website maintenance and technical issue resolution.</li>
-                <li>Worked on improving website layouts and responsiveness.</li>
-            </ul>
-        </div>
-
-        <div class="timeline-item">
-            <h3>Web Developer Intern</h3>
-            <p class="company">Golden Dreams Software Company</p>
-            <p class="date">July 2022 – August 2022</p>
-
-            <ul>
-                <li>Developed and styled web pages using HTML and CSS.</li>
-                <li>Assisted with responsive layouts and website maintenance.</li>
-                <li>Supported frontend improvements and basic website testing.</li>
-                <li>Assisted in implementing design requirements.</li>
-            </ul>
-        </div>
-
-    </div>
+</div>
 </section>
 
 <!-- PROJECTS -->
 
 <section class="projects" id="projects">
+<span class="tag">MY WORK</span>
+<h2 class="heading">Projects & Technical Experience</h2>
 
-    <span class="tag">MY WORK</span>
-    <h2 class="heading">Projects & Technical Experience</h2>
+<p class="subtitle">
+Selected academic, technical and freelance projects.
+</p>
 
-    <p class="subtitle">
-        Selected academic, technical and freelance projects
-        demonstrating my experience with web technologies
-        and business requirements.
-    </p>
+<div class="projects-grid">
 
-    <div class="projects-grid">
+<div class="card">
+<span class="project-number">01 / DATA MINING</span>
+<h3>Offer Finder for Mall Using Data Mining</h3>
+<p>
+Developed a web application designed to help shoppers
+discover mall offers, discounts and promotions.
 
-        <div class="card">
-            <span class="project-number">01 / DATA MINING</span>
+<br><br>
 
-            <h3>Offer Finder for Mall Using Data Mining</h3>
+Focused on simplifying offer discovery and reducing
+the time customers spend searching for promotions.
 
-            <p>
-                Developed a web application designed to help
-                shoppers discover mall offers, discounts and
-                promotions.
+<br><br>
 
-                <br><br>
+Worked on a technology-based solution addressing
+a practical customer requirement.
+</p>
+<span class="project-tech">PHP</span>
+<span class="project-tech">MySQL</span>
+<p class="project-status">Team Size: 4</p>
+</div>
 
-                Focused on simplifying offer discovery and
-                reducing the time customers spend searching
-                for promotions.
+<div class="card">
+<span class="project-number">02 / WEB DEVELOPMENT</span>
+<h3>Turf Booking System</h3>
+<p>
+Developed a web-based application for booking
+sports turf time slots.
 
-                <br><br>
+<br><br>
 
-                Worked on a technology-based solution addressing
-                a practical customer requirement.
-            </p>
+Focused on improving booking convenience and
+displaying slot availability.
 
-            <span class="project-tech">PHP</span>
-            <span class="project-tech">MySQL</span>
+<br><br>
 
-            <p class="project-status">Team Size: 4</p>
-        </div>
+Designed the booking workflow to help prevent
+double bookings and improve the reservation process.
+</p>
+<span class="project-tech">HTML</span>
+<span class="project-tech">CSS</span>
+<span class="project-tech">JavaScript</span>
+<span class="project-tech">PHP</span>
+<span class="project-tech">MySQL</span>
+<p class="project-status">Team Size: 2</p>
+</div>
 
-        <div class="card">
-            <span class="project-number">02 / WEB DEVELOPMENT</span>
+<div class="card">
+<span class="project-number">03 / FREELANCE PROJECT</span>
+<h3>Amicrest Jewellers – E-commerce Website</h3>
+<p>
+Working on an e-commerce website to establish
+the online presence of a Dubai-based jewellery business.
 
-            <h3>Turf Booking System</h3>
+<br><br>
 
-            <p>
-                Developed a web-based application for booking
-                sports turf time slots.
+Coordinating with the client to understand business
+requirements, website objectives and functional expectations.
 
-                <br><br>
+<br><br>
 
-                Focused on improving booking convenience
-                and displaying slot availability.
+Working on website structure, product categorisation
+and the overall shopping experience.
 
-                <br><br>
+<br><br>
 
-                Designed the booking workflow to help prevent
-                double bookings and improve the reservation process.
-            </p>
+Planning product filtering, online payment integration
+and customer enquiry channels.
 
-            <span class="project-tech">HTML</span>
-            <span class="project-tech">CSS</span>
-            <span class="project-tech">JavaScript</span>
-            <span class="project-tech">PHP</span>
-            <span class="project-tech">MySQL</span>
+<br><br>
 
-            <p class="project-status">Team Size: 2</p>
-        </div>
+Supporting responsive website development aligned
+with client requirements and business objectives.
+</p>
+<span class="project-tech">E-commerce</span>
+<span class="project-tech">Web Development</span>
+<span class="project-tech">Responsive Design</span>
+<p class="project-status">Client: Amicrest Jewellers, Dubai, UAE</p>
+<p class="project-status">Status: Ongoing</p>
+</div>
 
-        <div class="card">
-            <span class="project-number">03 / FREELANCE PROJECT</span>
-
-            <h3>Amicrest Jewellers – E-commerce Website</h3>
-
-            <p>
-                Working on an e-commerce website to establish
-                the online presence of a Dubai-based jewellery
-                business.
-
-                <br><br>
-
-                Coordinating with the client to understand
-                business requirements, website objectives
-                and functional expectations.
-
-                <br><br>
-
-                Working on website structure, product
-                categorisation and the overall shopping experience.
-
-                <br><br>
-
-                Planning e-commerce functionalities, including
-                product filtering, online payment integration
-                and customer enquiry channels.
-
-                <br><br>
-
-                Supporting responsive website development
-                aligned with client requirements and
-                business objectives.
-            </p>
-
-            <span class="project-tech">E-commerce</span>
-            <span class="project-tech">Web Development</span>
-            <span class="project-tech">Responsive Design</span>
-
-            <p class="project-status">
-                Client: Amicrest Jewellers, Dubai, UAE
-            </p>
-
-            <p class="project-status">Status: Ongoing</p>
-        </div>
-
-    </div>
+</div>
 </section>
 
 <!-- EDUCATION -->
 
 <section class="education" id="education">
+<span class="tag">ACADEMIC BACKGROUND</span>
+<h2 class="heading">Education</h2>
 
-    <span class="tag">ACADEMIC BACKGROUND</span>
-    <h2 class="heading">Education</h2>
-
-    <div class="timeline">
-
-        <div class="timeline-item">
-            <h3>Computer Engineering</h3>
-            <p class="company">K K Wagh Polytechnic</p>
-            <p class="date">2020 – 2024</p>
-
-            <p class="subtitle">
-                Diploma-level technical education with
-                a foundation in computer engineering,
-                programming and web technologies.
-            </p>
-        </div>
-
-    </div>
+<div class="timeline">
+<div class="timeline-item">
+<h3>Computer Engineering</h3>
+<p class="company">K K Wagh Polytechnic</p>
+<p class="date">2020 – 2024</p>
+<p class="subtitle">
+Diploma-level technical education with a foundation
+in computer engineering, programming and web technologies.
+</p>
+</div>
+</div>
 </section>
 
 <!-- CERTIFICATIONS -->
 
 <section class="certifications" id="certifications">
+<span class="tag">CONTINUOUS LEARNING</span>
+<h2 class="heading">Certifications</h2>
 
-    <span class="tag">CONTINUOUS LEARNING</span>
-    <h2 class="heading">Certifications</h2>
+<div class="certifications-grid">
 
-    <div class="certifications-grid">
+<div class="card">
+<h3>Full Stack Developer Certification</h3>
+<p>CodingSekhoo Training & Solution Pvt. Ltd.</p>
+</div>
 
-        <div class="card">
-            <h3>Full Stack Developer Certification</h3>
-            <p>CodingSekhoo Training & Solution Pvt. Ltd.</p>
-        </div>
+<div class="card">
+<h3>Python Certification</h3>
+<p>CodingSekhoo Training & Solution Pvt. Ltd.</p>
+</div>
 
-        <div class="card">
-            <h3>Python Certification</h3>
-            <p>CodingSekhoo Training & Solution Pvt. Ltd.</p>
-        </div>
+<div class="card">
+<h3>C & C++ Certification</h3>
+<p>TechnoKraft Training & Solution Pvt. Ltd.</p>
+</div>
 
-        <div class="card">
-            <h3>C & C++ Certification</h3>
-            <p>TechnoKraft Training & Solution Pvt. Ltd.</p>
-        </div>
+<div class="card">
+<h3>Data Analyst and Data Science with AI</h3>
+<p>TechnoKraft Training & Solution Pvt. Ltd.</p>
+</div>
 
-        <div class="card">
-            <h3>Data Analyst and Data Science with AI</h3>
-            <p>TechnoKraft Training & Solution Pvt. Ltd.</p>
-        </div>
-
-    </div>
+</div>
 </section>
 
 <!-- CONTACT -->
 
 <section class="contact" id="contact">
+<span class="tag">LET'S CONNECT</span>
+<h2 class="heading">Let's Work Together!</h2>
 
-    <span class="tag">LET'S CONNECT</span>
+<p>
+Open to opportunities in IT Business Analysis,
+Business Operations, Full Stack Development,
+Data Analytics, AI and Creative Design.
+</p>
 
-    <h2 class="heading">Let's Work Together!</h2>
+<div class="contact-details">
 
-    <p>
-        Open to opportunities in IT Business Analysis,
-        Business Operations, Full Stack Development,
-        Data Analytics and Technical Coordination.
-    </p>
+<div class="contact-item">
+<h3>Personal Email</h3>
+<a href="mailto:aditidhumal05@gmail.com">
+aditidhumal05@gmail.com
+</a>
+</div>
 
-    <div class="contact-details">
+<div class="contact-item">
+<h3>Official Email</h3>
+<a href="mailto:aditidhumal.official@gmail.com">
+aditidhumal.official@gmail.com
+</a>
+</div>
 
-        <div class="contact-item">
-            <h3>Personal Email</h3>
-            <a href="mailto:aditidhumal05@gmail.com">
-                aditidhumal05@gmail.com
-            </a>
-        </div>
+<div class="contact-item">
+<h3>Phone Number</h3>
+<a href="tel:+918208665456">+91 8208665456</a>
+</div>
 
-        <div class="contact-item">
-            <h3>Official Email</h3>
-            <a href="mailto:aditidhumal.official@gmail.com">
-                aditidhumal.official@gmail.com
-            </a>
-        </div>
+<div class="contact-item">
+<h3>LinkedIn</h3>
+<a href="https://www.linkedin.com/in/aditi-dhumal-2b6b273b2"
+target="_blank" rel="noopener noreferrer">
+Visit My LinkedIn Profile
+</a>
+</div>
 
-        <div class="contact-item">
-            <h3>Phone Number</h3>
-            <a href="tel:+918208665456">
-                +91 8208665456
-            </a>
-        </div>
+<div class="contact-item">
+<h3>Location</h3>
+<a href="https://www.google.com/maps/search/?api=1&query=Thane%2C%20Maharashtra%2C%20India"
+target="_blank" rel="noopener noreferrer">
+Thane, Maharashtra, India
+</a>
+</div>
 
-        <div class="contact-item">
-            <h3>LinkedIn</h3>
-            <a href="https://www.linkedin.com/in/aditi-dhumal-2b6b273b2"
-               target="_blank"
-               rel="noopener noreferrer">
-                Visit My LinkedIn Profile
-            </a>
-        </div>
+</div>
 
-        <div class="contact-item">
-            <h3>Location</h3>
-            <a href="https://www.google.com/maps/search/?api=1&query=Thane%2C%20Maharashtra%2C%20India"
-               target="_blank"
-               rel="noopener noreferrer">
-                Thane, Maharashtra, India
-            </a>
-        </div>
+<!-- ENQUIRY FORM -->
 
-    </div>
+<div class="enquiry-form">
+<h2 class="heading">Send Me an Enquiry</h2>
 
-    <!-- ENQUIRY FORM -->
+<p class="form-description">
+Have a job opportunity, project or collaboration
+in mind? Fill out the form and get in touch.
+</p>
 
-    <div class="enquiry-form">
+<form action="https://formsubmit.co/aditidhumal05@gmail.com"
+method="POST">
 
-        <h2 class="heading">Send Me an Enquiry</h2>
+<input type="hidden" name="_subject"
+value="New Enquiry From Aditi's Portfolio">
 
-        <p class="form-description">
-            Have a job opportunity, project or collaboration
-            in mind? Fill out the form and get in touch.
-        </p>
+<input type="hidden" name="_template" value="table">
 
-        <form action="https://formsubmit.co/aditidhumal05@gmail.com"
-              method="POST">
+<label for="name">Full Name *</label>
+<input type="text" id="name" name="Name"
+placeholder="Enter your full name" required>
 
-            <input type="hidden"
-                   name="_subject"
-                   value="New Enquiry From Aditi's Portfolio">
+<label for="email">Email Address *</label>
+<input type="email" id="email" name="Email"
+placeholder="Enter your email address" required>
 
-            <input type="hidden"
-                   name="_template"
-                   value="table">
+<label for="phone">Phone Number</label>
+<input type="tel" id="phone" name="Phone"
+placeholder="Enter your phone number">
 
-            <label for="name">Full Name *</label>
-            <input type="text"
-                   id="name"
-                   name="Name"
-                   placeholder="Enter your full name"
-                   required>
+<label for="enquiry">Enquiry Type *</label>
+<select id="enquiry" name="Enquiry Type" required>
+<option value="">Select enquiry type</option>
+<option>Job Opportunity</option>
+<option>Business Analyst Opportunity</option>
+<option>Full Stack Development</option>
+<option>Web Development Project</option>
+<option>Data Analytics</option>
+<option>AI and Technology</option>
+<option>Graphic Design</option>
+<option>Technical Coordination</option>
+<option>Collaboration</option>
+<option>Other</option>
+</select>
 
-            <label for="email">Email Address *</label>
-            <input type="email"
-                   id="email"
-                   name="Email"
-                   placeholder="Enter your email address"
-                   required>
+<label for="message">Your Message *</label>
+<textarea id="message" name="Message" rows="5"
+placeholder="Write your enquiry here..." required></textarea>
 
-            <label for="phone">Phone Number</label>
-            <input type="tel"
-                   id="phone"
-                   name="Phone"
-                   placeholder="Enter your phone number">
+<button type="submit" class="btn">
+Submit Enquiry
+</button>
 
-            <label for="enquiry">Enquiry Type *</label>
-            <select id="enquiry" name="Enquiry Type" required>
-                <option value="">Select enquiry type</option>
-                <option value="Job Opportunity">Job Opportunity</option>
-                <option value="Business Analyst Opportunity">Business Analyst Opportunity</option>
-                <option value="Full Stack Development">Full Stack Development</option>
-                <option value="Web Development Project">Web Development Project</option>
-                <option value="Data Analytics">Data Analytics</option>
-                <option value="AI and Technology">AI and Technology</option>
-                <option value="Technical Coordination">Technical Coordination</option>
-                <option value="Collaboration">Collaboration</option>
-                <option value="Other">Other</option>
-            </select>
+<p class="form-note">
+Your information will be used to respond to your enquiry.
+</p>
 
-            <label for="message">Your Message *</label>
-            <textarea id="message"
-                      name="Message"
-                      rows="5"
-                      placeholder="Write your enquiry here..."
-                      required></textarea>
+</form>
+</div>
 
-            <button type="submit" class="btn">
-                Submit Enquiry
-            </button>
-
-            <p class="form-note">
-                Your information will be used to respond
-                to your enquiry.
-            </p>
-
-        </form>
-    </div>
-
-    <div class="buttons" style="justify-content:center;">
-
-        <a href="mailto:aditidhumal05@gmail.com"
-           class="btn">
-            Email Me
-        </a>
-
-        <a href="tel:+918208665456"
-           class="btn btn-outline">
-            Call Me
-        </a>
-
-        <a href="https://www.linkedin.com/in/aditi-dhumal-2b6b273b2"
-           target="_blank"
-           rel="noopener noreferrer"
-           class="btn btn-outline">
-            LinkedIn Profile
-        </a>
-
-    </div>
+<div class="buttons" style="justify-content:center;">
+<a href="mailto:aditidhumal05@gmail.com" class="btn">Email Me</a>
+<a href="tel:+918208665456" class="btn btn-outline">Call Me</a>
+<a href="https://www.linkedin.com/in/aditi-dhumal-2b6b273b2"
+target="_blank" rel="noopener noreferrer"
+class="btn btn-outline">LinkedIn Profile</a>
+</div>
 
 </section>
 
-<!-- FOOTER -->
-
 <footer>
-    <p>© 2026 Aditi Dhumal. All Rights Reserved.</p>
-    <p>Designed with love ♡</p>
+<p>© 2026 Aditi Dhumal. All Rights Reserved.</p>
+<p>Designed with love ♡</p>
 </footer>
 
 </body>
