@@ -533,6 +533,57 @@ footer {
     padding:22px;
   }
 }
+
+/* Editorial blush + champagne polish */
+:root{--pink:#e7a8bc;--dark-pink:#ad647f;--light-pink:#fff1f5;--cream:#fffbf8;--text:#40343b;--muted:#82727a;--border:#ecd9df;--champagne:#d8bd98}
+body{background:var(--cream);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 8% 12%,rgba(231,168,188,.13),transparent 35%),radial-gradient(ellipse at 90% 55%,rgba(216,189,152,.10),transparent 32%)}
+nav{box-shadow:0 5px 24px rgba(105,65,80,.045)}
+.logo{letter-spacing:2px}
+nav a{position:relative;padding:5px 0}
+nav a:after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:1px;background:var(--champagne);transition:width .3s}
+nav a:hover:after{width:100%}
+section{position:relative}
+.hero{overflow:hidden;background:linear-gradient(125deg,#fff0f4 0%,#fffaf7 48%,#f6e8e8 100%)}
+.hero:after{content:"✧";position:absolute;right:7%;top:12%;font-size:80px;color:rgba(189,113,142,.18);animation:softFloat 6s ease-in-out infinite;pointer-events:none}
+.hero-photo img{box-shadow:0 20px 50px rgba(151,96,117,.16),0 0 0 1px rgba(216,189,152,.55)}
+.card,.contact-item,.enquiry-form{border-color:rgba(216,189,152,.45);box-shadow:0 12px 34px rgba(92,65,76,.055)}
+.card{position:relative;overflow:hidden}
+.card:before{content:"";position:absolute;top:0;left:0;width:54px;height:2px;background:linear-gradient(90deg,var(--champagne),transparent);transition:width .35s}
+.card:hover:before{width:100%}
+.card:hover{transform:translateY(-7px);box-shadow:0 18px 42px rgba(173,100,127,.13)}
+.skill{transition:transform .25s,background .25s}
+.skill:hover{transform:translateY(-3px);background:#f7dfe8}
+.btn{box-shadow:0 7px 18px rgba(173,100,127,.13)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid rgba(173,100,127,.3);outline-offset:4px}
+.project-number{display:inline-block;margin-bottom:13px;color:#aa7b70}
+.cert-link{display:inline-flex;align-items:center;gap:8px;margin-top:17px;padding:9px 15px;border:1px solid var(--champagne);border-radius:24px;color:var(--dark-pink);text-decoration:none;font-size:12px;font-weight:700;transition:.25s}
+.cert-link:hover{background:#fff1f5;transform:translateY(-2px)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+#scrollProgress{position:fixed;top:0;left:0;width:0;height:3px;background:linear-gradient(90deg,#dca2b4,#d8bd98);z-index:9999}
+#backToTop{position:fixed;right:25px;bottom:95px;width:43px;height:43px;border:1px solid var(--champagne);border-radius:50%;background:#fffaf7;color:var(--dark-pink);font-size:19px;cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:.3s;z-index:900}
+#backToTop.visible{opacity:1;visibility:visible;transform:translateY(0)}
+#whatsappFloat{position:fixed;right:22px;bottom:24px;z-index:900;display:flex;align-items:center;gap:9px;padding:12px 17px;border-radius:40px;background:#fffaf7;border:1px solid #c9dfca;color:#356a48;text-decoration:none;font-size:13px;font-weight:700;box-shadow:0 8px 25px rgba(52,98,65,.13);transition:.25s}
+#whatsappFloat:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(52,98,65,.18)}
+footer{border-top:1px solid var(--border)}
+.enquiry-form{overflow:hidden}
+#enquiryContent{transition:opacity .5s ease,transform .5s ease}
+#enquiryContent.closing{opacity:0;transform:translateY(-20px) scale(.97);pointer-events:none}
+#thankYouScreen{display:none;min-height:360px;text-align:center;align-items:center;justify-content:center;flex-direction:column;position:relative;overflow:hidden;opacity:0;transform:scale(.94);background:linear-gradient(135deg,#fff0f5,#ffedf2,#fffaf4);border:1px solid #efd5df;border-radius:18px;padding:35px 22px}
+#thankYouScreen.show{display:flex;animation:thankAppear .8s ease forwards}
+#thankYouScreen h2{font-family:'Playfair Display',serif;font-size:34px;color:#a85e7b;margin:10px 0}
+#thankYouScreen p{color:#986d7d;font-size:14px;max-width:430px}
+.thank-you-heart{font-size:42px;animation:heartPulse 1.6s ease-in-out infinite}
+.floating-heart{position:absolute;bottom:-25px;color:#d99ab0;font-size:23px;animation:floatHeart 5s linear infinite;opacity:0;pointer-events:none}
+.floating-heart:nth-child(1){left:12%;animation-delay:0s}.floating-heart:nth-child(2){left:32%;animation-delay:1.2s}.floating-heart:nth-child(3){left:70%;animation-delay:.6s}.floating-heart:nth-child(4){left:88%;animation-delay:1.8s}
+@keyframes thankAppear{to{opacity:1;transform:scale(1)}}
+@keyframes heartPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.17)}}
+@keyframes floatHeart{0%{transform:translateY(0) rotate(0);opacity:0}20%{opacity:.65}100%{transform:translateY(-360px) rotate(30deg);opacity:0}}
+@keyframes softFloat{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-13px) rotate(8deg)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+@media(max-width:760px){#whatsappFloat{right:15px;bottom:18px;padding:11px 14px}#backToTop{right:18px;bottom:83px}.hero:after{font-size:52px}}
+
 </style>
 </head>
 
@@ -962,44 +1013,52 @@ footer {
     <div class="card">
       <h3>Full Stack Developer Certification</h3>
       <p>CodingSekhoo Training & Solution Pvt. Ltd.</p>
+      <a class="cert-link" href="certificates/Full_Stack_Developer_Certificate.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
     </div>
 
     <div class="card">
       <h3>Python Certification</h3>
       <p>CodingSekhoo Training & Solution Pvt. Ltd.</p>
+      <a class="cert-link" href="certificates/Python_Certificate.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
     </div>
 
     <div class="card">
       <h3>C & C++ Certification</h3>
       <p>TechnoKraft Training & Solution Pvt. Ltd.</p>
+      <a class="cert-link" href="certificates/C_CPP_Certificate.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
     </div>
 
     <div class="card">
       <h3>Data Analyst and Data Science with AI</h3>
       <p>TechnoKraft Training & Solution Pvt. Ltd.</p>
+      <a class="cert-link" href="certificates/Data_Analyst_Data_Science_AI_Certificate.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
     </div>
 
     <div class="card">
       <h3>Introduction to Cloud Job Simulation</h3>
       <p>Datacom | Forage</p>
+      <a class="cert-link" href="certificates/Datacom_Cloud_Forage_Certificate.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
       <p class="date">December 15, 2026</p>
     </div>
 
     <div class="card">
       <h3>GenAI Powered Data Analytics Job Simulation</h3>
       <p>Tata | Forage</p>
+      <a class="cert-link" href="certificates/Tata_GenAI_Data_Analytics_Forage_Certificate.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
       <p class="date">December 15, 2026</p>
     </div>
 
     <div class="card">
       <h3>Cybersecurity Analyst Job Simulation</h3>
       <p>Tata | Forage</p>
+      <a class="cert-link" href="certificates/Tata_Cybersecurity_Analyst_Forage_Certificate.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
       <p class="date">December 15, 2026</p>
     </div>
 
     <div class="card">
       <h3>Introduction to Cybersecurity Job Simulation</h3>
       <p>Commonwealth Bank | Forage</p>
+      <a class="cert-link" href="certificates/Commonwealth_Bank_Introduction_to_Cybersecurity_Forage.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
       <p class="date">December 15, 2026</p>
       <p>
         Practical tasks in data analysis, incident response,
@@ -1010,6 +1069,7 @@ footer {
     <div class="card">
       <h3>Data Analytics Job Simulation</h3>
       <p>Deloitte | Forage</p>
+      <a class="cert-link" href="certificates/Deloitte_Data_Analytics_Forage.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
       <p class="date">December 15, 2026</p>
       <p>
         Practical tasks in data analysis and forensic technology.
@@ -1070,6 +1130,7 @@ footer {
 
   <!-- ENQUIRY FORM -->
   <div class="enquiry-form">
+    <div id="enquiryContent">
     <h2 class="heading">Send Me an Enquiry</h2>
     <p class="form-description">
       Have a job opportunity, project or collaboration
@@ -1129,6 +1190,16 @@ footer {
       </p>
 
     </form>
+    </div>
+    <div id="thankYouScreen" aria-live="polite">
+      <span class="floating-heart">♡</span><span class="floating-heart">♡</span>
+      <span class="floating-heart">♡</span><span class="floating-heart">♡</span>
+      <div class="thank-you-heart">💗</div>
+      <h2>Thank You, Lovely!</h2>
+      <p>Your enquiry means a lot to me. I’ll get back to you as soon as possible.</p>
+      <p style="margin-top:16px">Stay lovely and keep shining! 🎀</p>
+      <p style="margin-top:12px;font-family:'Playfair Display',serif">With love, Aditi ♡</p>
+    </div>
   </div>
 
   <div class="buttons" style="justify-content:center;">
@@ -1146,6 +1217,39 @@ footer {
   <p>© 2026 Aditi Dhumal. All Rights Reserved.</p>
   <p>Designed with love ♡</p>
 </footer>
+
+
+<div id="scrollProgress" aria-hidden="true"></div>
+<button id="backToTop" aria-label="Back to top">↑</button>
+<a id="whatsappFloat" href="https://wa.me/918208665456?text=Hello%20Aditi%2C%20I%20visited%20your%20portfolio." target="_blank" rel="noopener noreferrer" aria-label="Chat with Aditi on WhatsApp"><span class="wa-icon">☏</span><span>Let's chat</span></a>
+<script>
+(() => {
+  const targets = document.querySelectorAll("section .heading, .card, .timeline-item, .contact-item, .about-photo");
+  targets.forEach(el => el.classList.add("reveal"));
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {threshold:0.12});
+    targets.forEach(el => observer.observe(el));
+  } else targets.forEach(el => el.classList.add("visible"));
+
+  const progress = document.getElementById("scrollProgress");
+  const topButton = document.getElementById("backToTop");
+  const updateScroll = () => {
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    progress.style.width = (max > 0 ? window.scrollY / max * 100 : 0) + "%";
+    topButton.classList.toggle("visible", window.scrollY > 450);
+  };
+  window.addEventListener("scroll", updateScroll, {passive:true});
+  updateScroll();
+  topButton.addEventListener("click", () => window.scrollTo({top:0,behavior:"smooth"}));
+})();
+</script>
 
 <!-- GOOGLE SHEETS ENQUIRY CONNECTION -->
 <script>
@@ -1193,15 +1297,13 @@ footer {
         body: JSON.stringify(payload)
       });
 
-      status.classList.add("success-message");
-
-      status.innerHTML =
-        "<strong>Thank you, lovely! 💗</strong>" +
-        "Your enquiry means a lot to me. I've received your message " +
-        "and will get back to you soon." +
-        "<br><span>Until then, stay lovely and keep shining! 🎀</span>" +
-        "<br><em>With love, Aditi ♡</em>";
-
+      const content = document.getElementById("enquiryContent");
+      const thankYou = document.getElementById("thankYouScreen");
+      content.classList.add("closing");
+      setTimeout(() => {
+        content.style.display = "none";
+        thankYou.classList.add("show");
+      }, 550);
       form.reset();
       formStartedAt = Date.now();
 
