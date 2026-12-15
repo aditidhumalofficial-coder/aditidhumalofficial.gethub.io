@@ -817,6 +817,215 @@ footer p:first-child{letter-spacing:.4px}
   .contact-item{min-height:105px}
 }
 
+
+/* ===== Story-led homepage + glass editorial enquiry panel ===== */
+.story-hero{
+  min-height:min(850px,calc(100vh - 78px));
+  grid-template-columns:1.03fr .97fr;
+  padding-top:68px;
+  padding-bottom:94px;
+  gap:clamp(28px,5vw,78px);
+  background:
+    radial-gradient(ellipse at 75% 42%,rgba(255,255,255,.8),transparent 35%),
+    linear-gradient(128deg,#fff0f4 0%,#fffaf7 50%,#f4e6e4 100%);
+}
+.story-hero:before{
+  width:560px;height:560px;right:-210px;top:-230px;
+  border:1px solid rgba(173,100,127,.22);
+  box-shadow:0 0 0 24px rgba(255,255,255,.12),0 0 0 54px rgba(207,181,143,.07);
+}
+.story-hero:after{
+  width:400px;height:400px;left:-240px;bottom:-245px;
+  border:1px solid rgba(173,100,127,.18);
+}
+.hero-ambient-word{
+  position:absolute;z-index:0;left:3%;bottom:4%;
+  font:700 clamp(55px,9vw,130px)/.8 'Playfair Display',serif;
+  letter-spacing:-5px;color:rgba(173,100,127,.045);
+  white-space:nowrap;pointer-events:none;user-select:none;
+}
+.story-hero .hero-copy{max-width:690px}
+.story-hero .hero-tag{font-size:9px;letter-spacing:2px;line-height:1.7}
+.story-title{
+  position:relative;max-width:700px;margin:0 0 25px;
+  font:500 clamp(48px,6.6vw,86px)/.98 'Playfair Display',serif;
+  letter-spacing:-2.8px;color:#382c34;
+}
+.story-title span{
+  color:#a65f7b;font-style:italic;
+  text-shadow:0 7px 26px rgba(166,95,123,.12);
+}
+.story-title span:after{
+  bottom:-8px;height:12px;border-bottom:2px solid #d4b68e;
+}
+.story-hero .hero-intro{max-width:590px;font-size:14px;line-height:2.05}
+.story-hero .hero-buttons{margin-top:31px}
+.story-hero .btn{padding:15px 23px}
+.hero-footnote{
+  display:flex;align-items:center;gap:10px;margin-top:38px;padding-top:17px;
+  border-top:1px solid rgba(173,100,127,.19);color:#997b87;
+  font-size:8px;letter-spacing:2px;font-weight:700;
+}
+.hero-footnote-star{color:#c7a980;font-size:18px;animation:slowSpin 12s linear infinite}
+.hero-visual{
+  position:relative;min-height:545px;display:flex;align-items:center;justify-content:center;
+  isolation:isolate;animation:photoEnter 1.1s .16s both;
+}
+.visual-sun{
+  position:absolute;width:390px;height:390px;border-radius:50%;right:7%;top:12%;
+  background:radial-gradient(circle at 35% 30%,#fff 0%,#f9dce5 45%,#e8b6c7 100%);
+  filter:blur(.1px);opacity:.78;z-index:-2;
+  animation:softBreathe 8s ease-in-out infinite;
+}
+.visual-ring{position:absolute;border-radius:50%;border:1px solid rgba(173,100,127,.34);pointer-events:none}
+.ring-a{width:475px;height:475px;transform:rotate(-17deg);border-style:dashed;animation:slowSpin 48s linear infinite}
+.ring-b{width:530px;height:530px;border-color:rgba(207,181,143,.53);animation:slowSpin 65s linear infinite reverse}
+.hero-image-card{
+  position:relative;z-index:1;width:min(78%,370px);height:490px;padding:10px;
+  background:rgba(255,255,255,.73);border:1px solid rgba(207,181,143,.8);
+  border-radius:190px 190px 24px 24px;box-shadow:0 32px 85px rgba(96,59,75,.18);
+  transform:rotate(2.2deg);transition:transform .65s cubic-bezier(.2,.75,.25,1);
+  backdrop-filter:blur(12px);
+}
+.hero-image-card:hover{transform:rotate(0) translateY(-9px) scale(1.01)}
+.hero-image-card img{
+  display:block;width:100%;height:calc(100% - 49px);object-fit:cover;
+  border-radius:180px 180px 15px 15px;
+}
+.image-card-topline,.image-card-caption{
+  display:flex;justify-content:space-between;align-items:center;gap:8px;
+  height:29px;padding:0 8px;color:#98727f;font-size:7px;font-weight:700;letter-spacing:1.2px;
+}
+.image-card-caption{height:38px;color:#785765;font-size:8px}
+.floating-note{
+  position:absolute;z-index:3;display:flex;align-items:center;gap:9px;
+  padding:12px 15px;background:rgba(255,253,250,.88);border:1px solid rgba(234,216,223,.95);
+  border-radius:13px;box-shadow:0 15px 35px rgba(72,51,60,.11);
+  color:#9a6b7c;font-size:8px;line-height:1.5;letter-spacing:1.15px;
+  backdrop-filter:blur(12px);animation:noteDrift 6s ease-in-out infinite;
+}
+.floating-note strong{font-size:10px;color:#684756;letter-spacing:1.4px}
+.note-icon{font-size:21px;color:#c4a276}
+.note-role{left:0;top:17%;transform:rotate(-6deg)}
+.note-spark{right:-3%;bottom:20%;animation-delay:-2.5s;transform:rotate(5deg)}
+.note-location{
+  left:4%;bottom:9%;display:block;padding:10px 14px;
+  font-size:7px;letter-spacing:1.4px;animation-delay:-1.5s;transform:rotate(-3deg)
+}
+.note-location span{color:#bc7993;font-size:13px;margin-left:5px}
+.flower-a,.flower-b{position:absolute;z-index:0;pointer-events:none;color:#b97791}
+.flower-a{top:8%;right:12%;font-size:46px;animation:slowSpin 35s linear infinite}
+.flower-b{bottom:8%;right:11%;font-size:35px;color:#c8a879;animation:flowerFloat 7s ease-in-out infinite}
+.story-hero .scroll-cue{bottom:25px}
+
+/* Split enquiry section: separate personality panel + translucent form surface */
+.enquiry-layout{
+  width:min(1100px,100%);margin:55px auto 0;display:grid;
+  grid-template-columns:.82fr 1.18fr;align-items:stretch;gap:0;
+  border:1px solid rgba(231,206,216,.88);border-radius:28px;overflow:hidden;
+  background:rgba(255,255,255,.42);
+  box-shadow:0 28px 85px rgba(88,57,70,.11);
+}
+.enquiry-aside{
+  position:relative;isolation:isolate;overflow:hidden;
+  min-height:100%;padding:clamp(28px,4vw,50px);
+  display:flex;flex-direction:column;align-items:flex-start;
+  color:#fff8fa;
+  background:
+    radial-gradient(circle at 86% 10%,rgba(255,255,255,.22),transparent 29%),
+    linear-gradient(155deg,#a96781 0%,#89506a 62%,#6f465b 100%);
+}
+.enquiry-aside .tag{color:#f8dbe5;font-size:9px;letter-spacing:2.2px;position:relative;z-index:1}
+.enquiry-aside h3{
+  position:relative;z-index:1;margin:42px 0 17px;max-width:390px;
+  color:#fff9fa;font:500 clamp(31px,3.5vw,45px)/1.12 'Playfair Display',serif;
+  letter-spacing:-.7px;
+}
+.enquiry-aside h3 em{color:#f5d7c1;font-weight:500}
+.enquiry-aside>p{
+  position:relative;z-index:1;max-width:365px;margin:0;
+  color:rgba(255,248,250,.82);font-size:13px;line-height:1.95;
+}
+.aside-points{position:relative;z-index:1;display:grid;gap:17px;margin-top:36px}
+.aside-points div{display:flex;align-items:center;gap:13px}
+.aside-points span{
+  display:grid;place-items:center;width:29px;height:29px;border-radius:50%;
+  border:1px solid rgba(255,255,255,.38);color:#f7d8e2;font-size:9px;
+}
+.aside-points strong{font-size:11px;font-weight:600;letter-spacing:.3px;color:#fff8fa}
+.aside-signoff{position:relative;z-index:1;margin-top:auto;padding-top:42px;color:#f5dbe3;font:italic 18px 'Playfair Display',serif}
+.aside-signoff span{color:#f1d0b0;margin-left:5px}
+.aside-flower{position:absolute;z-index:0;right:23px;top:32%;font-size:100px;color:rgba(255,255,255,.10);animation:slowSpin 60s linear infinite}
+.aside-orb{position:absolute;z-index:0;border-radius:50%;pointer-events:none;border:1px solid rgba(255,255,255,.16)}
+.orb-one{width:290px;height:290px;right:-175px;bottom:-100px;box-shadow:0 0 0 22px rgba(255,255,255,.035),0 0 0 48px rgba(255,255,255,.025)}
+.orb-two{width:125px;height:125px;right:35px;bottom:34px;border-style:dashed;animation:slowSpin 28s linear infinite reverse}
+.enquiry-form{
+  position:relative;z-index:1;max-width:none;width:100%;margin:0;
+  padding:clamp(25px,4vw,48px);
+  border:0;border-radius:0;background:rgba(255,253,251,.72);
+  box-shadow:none;backdrop-filter:blur(20px);text-align:left;
+}
+.enquiry-form .heading{font-size:clamp(27px,3vw,36px);margin:0 0 9px;color:#4b3942;text-align:left}
+.enquiry-form .form-description{text-align:left;color:#897781;font-size:12px;line-height:1.8;margin-bottom:23px}
+.enquiry-form label{margin:13px 0 6px;color:#6e5360;font-size:11px;letter-spacing:.3px}
+.enquiry-form input,.enquiry-form select,.enquiry-form textarea{
+  background:rgba(255,255,255,.77);border:1px solid #ead9df;border-radius:12px;
+  padding:13px 15px;color:#473740;font-size:13px;transition:border-color .25s,box-shadow .25s,background .25s;
+}
+.enquiry-form input:focus,.enquiry-form select:focus,.enquiry-form textarea:focus{
+  border-color:#bc8298;background:white;box-shadow:0 0 0 4px rgba(188,130,152,.12);
+}
+.enquiry-form textarea{min-height:120px}
+.enquiry-form button{margin-top:18px;min-height:51px;letter-spacing:.5px}
+.enquiry-form button:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(152,83,111,.2)}
+.enquiry-form .form-note{font-size:10px;line-height:1.7;color:#98858d}
+.enquiry-form #thankYouScreen{border:0;border-radius:18px;min-height:470px}
+.enquiry-form #thankYouScreen h2{text-align:center}
+.enquiry-form #thankYouScreen p{text-align:center}
+@keyframes softBreathe{0%,100%{transform:scale(.97);opacity:.68}50%{transform:scale(1.04);opacity:.9}}
+@keyframes noteDrift{0%,100%{translate:0 0}50%{translate:0 -11px}}
+@keyframes flowerFloat{0%,100%{translate:0 0;rotate:-8deg}50%{translate:0 -13px;rotate:12deg}}
+@keyframes slowSpin{to{transform:rotate(360deg)}}
+@media(max-width:980px){
+ .story-hero{grid-template-columns:1fr 0.85fr;gap:20px}
+ .hero-image-card{height:430px;width:82%}
+ .ring-a{width:400px;height:400px}.ring-b{width:450px;height:450px}
+ .enquiry-layout{grid-template-columns:.75fr 1.25fr}
+ .enquiry-aside{padding:30px}.enquiry-form{padding:30px}
+}
+@media(max-width:760px){
+ .story-hero{grid-template-columns:1fr;min-height:auto;padding:60px 7% 78px;gap:22px}
+ .story-hero .hero-copy{order:1}.story-hero .hero-visual{order:2;min-height:425px;width:min(100%,450px);margin:0 auto}
+ .story-title{font-size:clamp(44px,10.8vw,65px);letter-spacing:-1.8px}
+ .hero-ambient-word{font-size:18vw;left:0;bottom:6%}
+ .hero-footnote{justify-content:center;font-size:7px}
+ .hero-image-card{width:min(76%,320px);height:405px}
+ .visual-sun{width:310px;height:310px;right:12%;top:14%}
+ .ring-a{width:360px;height:360px}.ring-b{width:410px;height:410px}
+ .note-role{left:0;top:17%}.note-spark{right:0;bottom:16%}.note-location{left:1%;bottom:4%}
+ .enquiry-layout{grid-template-columns:1fr;margin-top:36px;border-radius:23px}
+ .enquiry-aside{min-height:340px;padding:30px 28px}
+ .enquiry-aside h3{margin:25px 0 14px;max-width:480px;font-size:35px}
+ .aside-points{grid-template-columns:1fr;gap:11px;margin-top:24px}
+ .aside-signoff{padding-top:25px}
+ .enquiry-form{padding:29px 24px}
+ .enquiry-form #thankYouScreen{min-height:350px}
+}
+@media(max-width:420px){
+ .story-hero .hero-visual{min-height:360px}
+ .hero-image-card{height:345px}
+ .ring-a{width:305px;height:305px}.ring-b{width:345px;height:345px}
+ .floating-note{padding:10px 11px;font-size:7px}
+ .note-icon{font-size:17px}.note-spark{right:-4px}
+ .enquiry-aside{padding:26px 22px}
+ .enquiry-form{padding:24px 18px}
+ .enquiry-form .heading{font-size:28px}
+}
+@media(prefers-reduced-motion:reduce){
+ .story-hero .hero-copy,.story-hero .hero-visual{animation:none}
+ .visual-ring,.visual-flower,.floating-note,.visual-sun,.hero-footnote-star{animation:none!important}
+}
+
 </style>
 </head>
 
@@ -840,35 +1049,43 @@ footer p:first-child{letter-spacing:.4px}
 </nav>
 
 <!-- HOME -->
-<section class="hero" id="home">
+<section class="hero story-hero" id="home">
+  <div class="hero-ambient-word" aria-hidden="true">CURIOUS BY DESIGN</div>
   <div class="hero-copy">
     <div class="hero-availability"><span class="availability-dot"></span> OPEN TO MEANINGFUL OPPORTUNITIES</div>
-    <span class="tag hero-tag">BUSINESS <i>✳</i> TECHNOLOGY <i>✳</i> CREATIVE THINKING</span>
-    <h1>Turning ideas into <span>meaningful</span> digital experiences.</h1>
+    <span class="tag hero-tag">A LITTLE BUSINESS <i>✳</i> A LITTLE TECHNOLOGY <i>✳</i> A LOT OF CURIOSITY</span>
+    <h1 class="story-title">I turn curious ideas into <span>meaningful</span> experiences.</h1>
     <p class="hero-intro">
-      Hello, I'm <strong>Aditi Dhumal</strong> — a business and technology professional
-      interested in business analysis, operations, web development, AI and data analytics.
-      I love bringing structure to ideas and creating experiences that make an impact.
+      I'm <strong>Aditi Dhumal</strong> — a business and technology professional who enjoys
+      connecting people, processes and digital possibilities. From business analysis and
+      operations to web development, AI and data, I like making complex things feel clear.
     </p>
     <div class="buttons hero-buttons">
-      <a href="#projects" class="btn">Explore my work <span>↗</span></a>
-      <a href="#contact" class="btn btn-outline">Let's connect</a>
+      <a href="#projects" class="btn">Explore my world <span>↗</span></a>
+      <a href="#contact" class="btn btn-outline">Start a conversation</a>
     </div>
-    <div class="hero-facts">
-      <div><strong>Business</strong><span>Analysis & Operations</span></div>
-      <div><strong>Technology</strong><span>Web, AI & Data</span></div>
-      <div><strong>Creative</strong><span>Ideas into experiences</span></div>
+    <div class="hero-footnote">
+      <span class="hero-footnote-star">✳</span>
+      <span>THOUGHTFUL WORK. CURIOUS MIND. ALWAYS LEARNING.</span>
     </div>
   </div>
 
-  <div class="hero-photo">
-    <div class="photo-orbit orbit-one"></div>
-    <div class="photo-orbit orbit-two"></div>
-    <div class="photo-frame"><img src="AD.jpeg" alt="Aditi Dhumal"></div>
-    <div class="photo-sticker sticker-top"><span>✳</span> CURIOUS MIND</div>
-    <div class="photo-sticker sticker-bottom">BASED IN THANE, INDIA <span>♡</span></div>
+  <div class="hero-visual" aria-label="Portrait of Aditi Dhumal">
+    <div class="visual-sun"></div>
+    <div class="visual-ring ring-a"></div>
+    <div class="visual-ring ring-b"></div>
+    <div class="visual-flower flower-a" aria-hidden="true">✳</div>
+    <div class="visual-flower flower-b" aria-hidden="true">✿</div>
+    <div class="hero-image-card">
+      <div class="image-card-topline"><span>THE PERSON BEHIND THE IDEAS</span><span>01 / 01</span></div>
+      <img src="AD.jpeg" alt="Aditi Dhumal">
+      <div class="image-card-caption"><span>ADITI DHUMAL</span><span>BUSINESS × TECH × CREATIVE</span></div>
+    </div>
+    <div class="floating-note note-role"><span class="note-icon">✦</span><span>BUSINESS<br><strong>THINKER</strong></span></div>
+    <div class="floating-note note-spark"><span class="note-icon">✳</span><span>TECHNOLOGY<br><strong>ENTHUSIAST</strong></span></div>
+    <div class="floating-note note-location">MADE WITH CURIOSITY <span>♡</span></div>
   </div>
-  <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+  <a class="scroll-cue" href="#about"><span></span> SCROLL TO DISCOVER</a>
 </section>
 <div class="marquee-band" aria-label="Areas of interest">
   <div class="marquee-track"><span>BUSINESS ANALYSIS</span><b>✳</b><span>DATA & AI</span><b>✳</b><span>WEB DEVELOPMENT</span><b>✳</b><span>CREATIVE THINKING</span><b>✳</b><span>BUSINESS ANALYSIS</span><b>✳</b><span>DATA & AI</span><b>✳</b><span>WEB DEVELOPMENT</span><b>✳</b><span>CREATIVE THINKING</span><b>✳</b></div>
@@ -1367,7 +1584,21 @@ footer p:first-child{letter-spacing:.4px}
   </div>
 
   <!-- ENQUIRY FORM -->
-  <div class="enquiry-form">
+  <div class="enquiry-layout">
+    <aside class="enquiry-aside">
+      <span class="tag">A NOTE TO SAY HELLO</span>
+      <div class="aside-flower" aria-hidden="true">✿</div>
+      <h3>Every good idea begins with a <em>conversation.</em></h3>
+      <p>Have a role, a project, or a collaboration in mind? Tell me a little about it. I'd love to hear what you're working on.</p>
+      <div class="aside-points">
+        <div><span>01</span><strong>Share your idea</strong></div>
+        <div><span>02</span><strong>Let's explore possibilities</strong></div>
+        <div><span>03</span><strong>Make something meaningful</strong></div>
+      </div>
+      <div class="aside-signoff">Until then, stay curious. <span>♡</span></div>
+      <div class="aside-orb orb-one"></div><div class="aside-orb orb-two"></div>
+    </aside>
+    <div class="enquiry-form">
     <div id="enquiryContent">
     <h2 class="heading">Send Me an Enquiry</h2>
     <p class="form-description">
@@ -1437,6 +1668,7 @@ footer p:first-child{letter-spacing:.4px}
       <p id="thankYouMessage" role="status" aria-live="polite">Your enquiry request is being sent. Please keep this page open for a moment.</p>
       <p style="margin-top:16px">Stay lovely and keep shining! 🎀</p>
       <p style="margin-top:12px;font-family:'Playfair Display',serif">With love, Aditi ♡</p>
+    </div>
     </div>
   </div>
 
