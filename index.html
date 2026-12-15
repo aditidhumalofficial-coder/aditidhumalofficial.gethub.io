@@ -974,7 +974,7 @@ footer{border-top:1px solid var(--border)}
       <span class="project-tech">Security Awareness</span>
       <span class="project-tech">MFA</span>
       <p class="project-status">Project: Security Awareness Infographic</p>
-      <a class="cert-link" href="https://aditidhumalofficial-coder.github.io/aditidhumalofficial.gethub.io/projects/Password_Security_Awareness_Infographic.pdf" target="_blank" rel="noopener noreferrer">View Case Study ↗</a>
+      <a class="cert-link" href="#" data-archive-entry="projects/Password_Security_Awareness_Infographic.pdf" target="_blank" rel="noopener noreferrer">View Case Study ↗</a>
     </div>
 
     <div class="card">
@@ -998,7 +998,7 @@ footer{border-top:1px solid var(--border)}
       <span class="project-tech">Data Visualization</span>
       <span class="project-tech">Fraud Analysis</span>
       <p class="project-status">Project: Fraud Detection Dashboard</p>
-      <a class="cert-link" href="https://aditidhumalofficial-coder.github.io/aditidhumalofficial.gethub.io/projects/Commonwealth_Bank_Fraud_Detection_Dashboard.pdf" target="_blank" rel="noopener noreferrer">View Dashboard PDF ↗</a>
+      <a class="cert-link" href="#" data-archive-entry="projects/Commonwealth_Bank_Fraud_Detection_Dashboard.pdf" target="_blank" rel="noopener noreferrer">View Dashboard PDF ↗</a>
     </div>
 
   </div>
@@ -1058,7 +1058,7 @@ footer{border-top:1px solid var(--border)}
       <p>Datacom | Forage</p>
       <p class="date">Certificate of Completion · December 15, 2026</p>
       <p>Practical tasks: registering an application on the cloud and creating a GitHub Actions workflow.</p>
-      <a class="cert-link" href="https://aditidhumalofficial-coder.github.io/aditidhumalofficial.gethub.io/certificates/Introduction_to_Cloud_Datacom.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+      <a class="cert-link" href="#" data-archive-entry="certificates/Datacom_Cloud_Forage_Certificate.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
     </div>
 
     <div class="card">
@@ -1066,7 +1066,7 @@ footer{border-top:1px solid var(--border)}
       <p>Tata | Forage</p>
       <p class="date">Certificate of Completion · December 15, 2026</p>
       <p>Exploratory data analysis and risk profiling, AI-based delinquency prediction, business reporting and data storytelling, and an AI-driven collections strategy.</p>
-      <a class="cert-link" href="https://aditidhumalofficial-coder.github.io/aditidhumalofficial.gethub.io/certificates/GenAI_Data_Analytics_Tata.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+      <a class="cert-link" href="#" data-archive-entry="certificates/Tata_GenAI_Data_Analytics_Forage_Certificate.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
     </div>
 
     <div class="card">
@@ -1074,7 +1074,7 @@ footer{border-top:1px solid var(--border)}
       <p>Tata | Forage</p>
       <p class="date">Certificate of Completion · December 15, 2026</p>
       <p>Identity and access management (IAM) fundamentals, IAM strategy assessment, custom IAM solutions and platform integration.</p>
-      <a class="cert-link" href="https://aditidhumalofficial-coder.github.io/aditidhumalofficial.gethub.io/certificates/Cybersecurity_Analyst_Tata.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+      <a class="cert-link" href="#" data-archive-entry="certificates/Tata_Cybersecurity_Analyst_Forage_Certificate.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
     </div>
 
     <div class="card">
@@ -1082,7 +1082,7 @@ footer{border-top:1px solid var(--border)}
       <p>Commonwealth Bank | Forage</p>
       <p class="date">Certificate of Completion · December 15, 2026</p>
       <p>Practical tasks in data analysis, incident response, security awareness and penetration testing.</p>
-      <a class="cert-link" href="https://aditidhumalofficial-coder.github.io/aditidhumalofficial.gethub.io/certificates/Introduction_to_Cybersecurity_Commonwealth_Bank.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+      <a class="cert-link" href="#" data-archive-entry="certificates/Commonwealth_Bank_Introduction_to_Cybersecurity_Forage.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
     </div>
 
     <div class="card">
@@ -1090,7 +1090,7 @@ footer{border-top:1px solid var(--border)}
       <p>Deloitte | Forage</p>
       <p class="date">Certificate of Completion · December 15, 2026</p>
       <p>Practical tasks in data analysis and forensic technology.</p>
-      <a class="cert-link" href="https://aditidhumalofficial-coder.github.io/aditidhumalofficial.gethub.io/certificates/Data_Analytics_Deloitte.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+      <a class="cert-link" href="#" data-archive-entry="certificates/Deloitte_Data_Analytics_Forage.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
     </div>
 
   </div>
@@ -1346,6 +1346,66 @@ footer{border-top:1px solid var(--border)}
         button.disabled = false;
         button.textContent = "Try Again";
       }, 250);
+    });
+  });
+})();
+</script>
+
+
+<!-- Open individual PDFs from the certificates and case studies archive -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script>
+(() => {
+  const ARCHIVE_URL = "https://aditidhumalofficial-coder.github.io/aditidhumalofficial.gethub.io/Aditi_Portfolio_Certificates_and_Case_Studies%20(2).zip";
+  let archivePromise = null;
+
+  function getArchive() {
+    if (!archivePromise) {
+      archivePromise = fetch(ARCHIVE_URL)
+        .then(response => {
+          if (!response.ok) throw new Error("The document archive could not be downloaded.");
+          return response.blob();
+        })
+        .then(blob => JSZip.loadAsync(blob))
+        .catch(error => {
+          archivePromise = null;
+          throw error;
+        });
+    }
+    return archivePromise;
+  }
+
+  document.querySelectorAll("a[data-archive-entry]").forEach(link => {
+    const originalLabel = link.textContent.trim();
+    link.addEventListener("click", async event => {
+      event.preventDefault();
+      if (link.dataset.opening === "true") return;
+
+      const newTab = window.open("about:blank", "_blank");
+      if (!newTab) {
+        alert("Please allow pop-ups for this portfolio to view the PDF.");
+        return;
+      }
+
+      link.dataset.opening = "true";
+      link.textContent = "Opening PDF...";
+      try {
+        if (typeof JSZip === "undefined") throw new Error("The PDF viewer library did not load.");
+        const archive = await getArchive();
+        const entry = archive.file(link.dataset.archiveEntry);
+        if (!entry) throw new Error("This PDF is not present in the archive.");
+        const pdfBlob = await entry.async("blob");
+        const pdfUrl = URL.createObjectURL(new Blob([pdfBlob], {type:"application/pdf"}));
+        newTab.location.href = pdfUrl;
+        window.setTimeout(() => URL.revokeObjectURL(pdfUrl), 120000);
+      } catch (error) {
+        newTab.close();
+        alert("Sorry, this PDF could not be opened. Please try again, or use the ZIP download in the repository.");
+        console.error(error);
+      } finally {
+        link.textContent = originalLabel;
+        delete link.dataset.opening;
+      }
     });
   });
 })();
