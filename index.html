@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Aditi Dhumal | Professional Portfolio</title>
-<meta name="description" content="Aditi Dhumal's portfolio in web development, data analytics and business analysis.">
+<meta name="description" content="Aditi Dhumal's professional portfolio in web development, data analytics and business analysis.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -192,8 +193,7 @@ section {
 }
 
 .skills-grid,
-.projects-grid,
-.experience-grid {
+.projects-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     gap: 22px;
@@ -298,13 +298,9 @@ section {
     background: linear-gradient(135deg, #fff1f5, #f9e2eb);
 }
 
-.contact p {
+.contact > p {
     color: var(--muted);
     margin-bottom: 18px;
-}
-
-.contact .buttons {
-    justify-content: center;
 }
 
 .contact-details {
@@ -336,6 +332,78 @@ section {
 .contact-item a:hover {
     color: var(--dark-pink);
     text-decoration: underline;
+}
+
+/* ENQUIRY FORM */
+
+.enquiry-form {
+    max-width: 650px;
+    margin: 55px auto 0;
+    padding: 35px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(180,110,140,.10);
+    text-align: left;
+}
+
+.enquiry-form .heading {
+    text-align: center;
+    font-size: 32px;
+}
+
+.form-description {
+    text-align: center;
+    color: var(--muted);
+    margin-bottom: 25px;
+}
+
+.enquiry-form label {
+    display: block;
+    margin: 14px 0 5px;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.enquiry-form input,
+.enquiry-form select,
+.enquiry-form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 14px;
+    background: var(--cream);
+    color: var(--text);
+    outline: none;
+}
+
+.enquiry-form input:focus,
+.enquiry-form select:focus,
+.enquiry-form textarea:focus {
+    border-color: var(--dark-pink);
+    box-shadow: 0 0 0 3px rgba(189,113,142,.10);
+}
+
+.enquiry-form textarea {
+    resize: vertical;
+}
+
+.enquiry-form button {
+    width: 100%;
+    margin-top: 20px;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.form-note {
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 15px;
 }
 
 footer {
@@ -393,6 +461,10 @@ footer {
 
     .heading {
         font-size: 32px;
+    }
+
+    .enquiry-form {
+        padding: 22px;
     }
 }
 </style>
@@ -656,7 +728,6 @@ footer {
     <h2 class="heading">Education</h2>
 
     <div class="timeline">
-
         <div class="timeline-item">
             <h3>Diploma in Computer Technology</h3>
             <p>Completed | Mumbai University</p>
@@ -665,7 +736,6 @@ footer {
                 in computer technology and engineering.
             </p>
         </div>
-
     </div>
 
     <p class="subtitle">
@@ -676,9 +746,10 @@ footer {
     </p>
 </section>
 
-<!-- CONTACT -->
+<!-- CONTACT AND ENQUIRY -->
 
 <section class="contact" id="contact">
+
     <span class="tag">LET'S CONNECT</span>
     <h2 class="heading">Let's Work Together!</h2>
 
@@ -687,6 +758,8 @@ footer {
         Data Analytics, Business Analysis and other
         technology-oriented roles.
     </p>
+
+    <!-- CONTACT DETAILS -->
 
     <div class="contact-details">
 
@@ -731,12 +804,92 @@ footer {
 
     </div>
 
-    <div class="buttons">
-        <a href="mailto:aditidhumal05@gmail.com" class="btn">
+    <!-- ENQUIRY FORM -->
+
+    <div class="enquiry-form">
+
+        <h2 class="heading">Send Me an Enquiry</h2>
+
+        <p class="form-description">
+            Have an opportunity, project or collaboration in mind?
+            Fill out the form and I'll get back to you.
+        </p>
+
+        <form action="https://formsubmit.co/aditidhumal05@gmail.com"
+              method="POST">
+
+            <input type="hidden"
+                   name="_subject"
+                   value="New Enquiry From Aditi's Portfolio">
+
+            <input type="hidden"
+                   name="_template"
+                   value="table">
+
+            <input type="hidden"
+                   name="_captcha"
+                   value="true">
+
+            <label for="name">Full Name *</label>
+            <input type="text"
+                   id="name"
+                   name="Name"
+                   placeholder="Enter your full name"
+                   required>
+
+            <label for="email">Email Address *</label>
+            <input type="email"
+                   id="email"
+                   name="Email"
+                   placeholder="Enter your email address"
+                   required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel"
+                   id="phone"
+                   name="Phone"
+                   placeholder="Enter your phone number">
+
+            <label for="enquiry">Enquiry Type *</label>
+            <select id="enquiry" name="Enquiry Type" required>
+                <option value="">Select enquiry type</option>
+                <option value="Job Opportunity">Job Opportunity</option>
+                <option value="Web Development Project">Web Development Project</option>
+                <option value="Data Analytics">Data Analytics</option>
+                <option value="Business Analysis">Business Analysis</option>
+                <option value="Collaboration">Collaboration</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label for="message">Your Message *</label>
+            <textarea id="message"
+                      name="Message"
+                      rows="5"
+                      placeholder="Write your enquiry here..."
+                      required></textarea>
+
+            <button type="submit" class="btn">
+                Submit Enquiry
+            </button>
+
+            <p class="form-note">
+                Your information will be used to respond to your enquiry.
+            </p>
+
+        </form>
+    </div>
+
+    <!-- QUICK CONTACT BUTTONS -->
+
+    <div class="buttons" style="justify-content:center;">
+
+        <a href="mailto:aditidhumal05@gmail.com"
+           class="btn">
             Email Me
         </a>
 
-        <a href="tel:+918208665456" class="btn btn-outline">
+        <a href="tel:+918208665456"
+           class="btn btn-outline">
             Call Me
         </a>
 
@@ -746,7 +899,9 @@ footer {
            class="btn btn-outline">
             LinkedIn Profile
         </a>
+
     </div>
+
 </section>
 
 <!-- FOOTER -->
