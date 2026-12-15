@@ -777,6 +777,46 @@ footer p:first-child{letter-spacing:.4px}
  .reveal{opacity:1!important;transform:none!important}
 }
 
+
+/* Four-contact-card row: one clean line on desktop */
+.contact-details{
+  display:grid !important;
+  grid-template-columns:repeat(4,minmax(0,1fr)) !important;
+  gap:16px !important;
+  max-width:1080px !important;
+  margin:38px auto 0 !important;
+  align-items:stretch;
+}
+.contact-item{
+  min-width:0;
+  min-height:132px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  padding:19px 14px !important;
+  text-align:center;
+}
+.contact-item h3{
+  font-size:clamp(15px,1.35vw,19px);
+  white-space:nowrap;
+}
+.contact-item a{
+  font-size:clamp(11px,.95vw,13px);
+  line-height:1.55;
+  overflow-wrap:anywhere;
+}
+@media(max-width:760px){
+  .contact-details{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:12px !important}
+  .contact-item{min-height:120px;padding:16px 10px !important}
+  .contact-item h3{font-size:16px;white-space:normal}
+  .contact-item a{font-size:12px}
+}
+@media(max-width:390px){
+  .contact-details{grid-template-columns:1fr !important}
+  .contact-item{min-height:105px}
+}
+
 </style>
 </head>
 
@@ -1321,14 +1361,6 @@ footer p:first-child{letter-spacing:.4px}
       <a href="https://www.linkedin.com/in/aditi-dhumal-2b6b273b2"
          target="_blank" rel="noopener noreferrer">
         Visit My LinkedIn Profile
-      </a>
-    </div>
-
-    <div class="contact-item">
-      <h3>Location</h3>
-      <a href="https://www.google.com/maps/search/?api=1&query=Thane%2C%20Maharashtra%2C%20India"
-         target="_blank" rel="noopener noreferrer">
-        Thane, Maharashtra, India
       </a>
     </div>
 
