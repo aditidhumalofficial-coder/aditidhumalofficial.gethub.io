@@ -584,6 +584,23 @@ footer{border-top:1px solid var(--border)}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
 @media(max-width:760px){#whatsappFloat{right:15px;bottom:18px;padding:11px 14px}#backToTop{right:18px;bottom:83px}.hero:after{font-size:52px}}
 
+
+/* Keep credentials visible even when scroll-reveal animation is delayed */
+.certifications-grid .card.reveal,
+.certifications-grid .card {
+  opacity:1 !important;
+  transform:none !important;
+  visibility:visible !important;
+}
+.certifications-grid .card:hover {
+  transform:translateY(-5px) !important;
+}
+.certifications-grid .cert-link {
+  display:inline-flex !important;
+  visibility:visible !important;
+  margin-top:16px;
+}
+
 </style>
 </head>
 
@@ -1039,43 +1056,41 @@ footer{border-top:1px solid var(--border)}
     <div class="card">
       <h3>Introduction to Cloud Job Simulation</h3>
       <p>Datacom | Forage</p>
-      <a class="cert-link" href="certificates/Datacom_Cloud_Forage_Certificate.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
-      <p class="date">December 15, 2026</p>
+      <p class="date">Certificate of Completion · December 15, 2026</p>
+      <p>Practical tasks: registering an application on the cloud and creating a GitHub Actions workflow.</p>
+      <a class="cert-link" href="certificates/Introduction_to_Cloud_Datacom.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
     </div>
 
     <div class="card">
       <h3>GenAI Powered Data Analytics Job Simulation</h3>
       <p>Tata | Forage</p>
-      <a class="cert-link" href="certificates/Tata_GenAI_Data_Analytics_Forage_Certificate.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
-      <p class="date">December 15, 2026</p>
+      <p class="date">Certificate of Completion · December 15, 2026</p>
+      <p>Exploratory data analysis and risk profiling, AI-based delinquency prediction, business reporting and data storytelling, and an AI-driven collections strategy.</p>
+      <a class="cert-link" href="certificates/GenAI_Data_Analytics_Tata.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
     </div>
 
     <div class="card">
       <h3>Cybersecurity Analyst Job Simulation</h3>
       <p>Tata | Forage</p>
-      <a class="cert-link" href="certificates/Tata_Cybersecurity_Analyst_Forage_Certificate.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
-      <p class="date">December 15, 2026</p>
+      <p class="date">Certificate of Completion · December 15, 2026</p>
+      <p>Identity and access management (IAM) fundamentals, IAM strategy assessment, custom IAM solutions and platform integration.</p>
+      <a class="cert-link" href="certificates/Cybersecurity_Analyst_Tata.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
     </div>
 
     <div class="card">
       <h3>Introduction to Cybersecurity Job Simulation</h3>
       <p>Commonwealth Bank | Forage</p>
-      <a class="cert-link" href="certificates/Commonwealth_Bank_Introduction_to_Cybersecurity_Forage.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
-      <p class="date">December 15, 2026</p>
-      <p>
-        Practical tasks in data analysis, incident response,
-        security awareness and penetration testing.
-      </p>
+      <p class="date">Certificate of Completion · December 15, 2026</p>
+      <p>Practical tasks in data analysis, incident response, security awareness and penetration testing.</p>
+      <a class="cert-link" href="certificates/Introduction_to_Cybersecurity_Commonwealth_Bank.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
     </div>
 
     <div class="card">
       <h3>Data Analytics Job Simulation</h3>
       <p>Deloitte | Forage</p>
-      <a class="cert-link" href="certificates/Deloitte_Data_Analytics_Forage.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
-      <p class="date">December 15, 2026</p>
-      <p>
-        Practical tasks in data analysis and forensic technology.
-      </p>
+      <p class="date">Certificate of Completion · December 15, 2026</p>
+      <p>Practical tasks in data analysis and forensic technology.</p>
+      <a class="cert-link" href="certificates/Data_Analytics_Deloitte.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
     </div>
 
   </div>
