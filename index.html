@@ -1,12 +1,13 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Aditi Dhumal | Technology and Business Portfolio</title>
+<title>Aditi Dhumal | Professional Portfolio</title>
 
-<meta name="description" content="Aditi Dhumal's professional portfolio showcasing web development, data analytics and business analysis.">
+<meta name="description" content="Aditi Dhumal's portfolio in web development, data analytics and business analysis.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,6 +22,7 @@
     --text: #453640;
     --muted: #85727e;
     --white: #ffffff;
+    --border: #f2dce5;
 }
 
 * {
@@ -41,13 +43,13 @@ nav {
     position: sticky;
     top: 0;
     z-index: 100;
-    background: rgba(255,250,249,0.95);
+    background: rgba(255,250,249,.96);
     backdrop-filter: blur(12px);
     padding: 18px 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-bottom: 1px solid #f3dce4;
+    border-bottom: 1px solid var(--border);
 }
 
 .logo {
@@ -59,8 +61,9 @@ nav {
 
 nav ul {
     display: flex;
-    gap: 25px;
+    gap: 22px;
     list-style: none;
+    flex-wrap: wrap;
 }
 
 nav a {
@@ -75,32 +78,32 @@ nav a:hover {
 }
 
 section {
-    padding: 90px 10%;
-    scroll-margin-top: 75px;
+    padding: 85px 10%;
+    scroll-margin-top: 85px;
 }
 
 .hero {
     min-height: 85vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: flex-start;
+    display: grid;
+    grid-template-columns: 1.3fr .7fr;
+    gap: 45px;
+    align-items: center;
     background: linear-gradient(135deg, #fff1f5, #fffaf9, #f9e2eb);
 }
 
 .tag {
     color: var(--dark-pink);
     font-weight: 700;
-    letter-spacing: 3px;
+    letter-spacing: 2px;
     font-size: 12px;
     text-transform: uppercase;
 }
 
 .hero h1 {
     font-family: 'Playfair Display', serif;
-    font-size: clamp(42px, 7vw, 75px);
+    font-size: clamp(42px, 6vw, 70px);
     line-height: 1.15;
-    margin: 22px 0;
+    margin: 20px 0;
 }
 
 .hero h1 span {
@@ -110,25 +113,41 @@ section {
 .hero p {
     max-width: 650px;
     color: var(--muted);
-    font-size: 17px;
+    font-size: 16px;
+}
+
+.hero-photo {
+    display: flex;
+    justify-content: center;
+}
+
+.hero-photo img {
+    width: 100%;
+    max-width: 340px;
+    height: 390px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 45% 45% 20px 20px;
+    border: 7px solid white;
+    box-shadow: 0 15px 40px rgba(180,110,140,.18);
 }
 
 .buttons {
     display: flex;
-    gap: 15px;
+    gap: 14px;
     flex-wrap: wrap;
-    margin-top: 30px;
+    margin-top: 28px;
 }
 
 .btn {
     display: inline-block;
-    padding: 13px 25px;
+    padding: 12px 24px;
     border-radius: 30px;
     text-decoration: none;
     background: var(--dark-pink);
     color: white;
     font-weight: 600;
-    transition: 0.3s;
+    transition: .3s;
 }
 
 .btn:hover {
@@ -145,16 +164,33 @@ section {
 .heading {
     font-family: 'Playfair Display', serif;
     font-size: 40px;
-    margin: 10px 0 25px;
+    margin: 10px 0 22px;
 }
 
 .subtitle {
     color: var(--muted);
-    max-width: 750px;
+    max-width: 780px;
 }
 
 .about {
     background: white;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: .7fr 1.3fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.about-photo img {
+    width: 100%;
+    max-width: 280px;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 22px;
+    border: 6px solid var(--light-pink);
+    box-shadow: 0 10px 30px rgba(180,110,140,.12);
 }
 
 .skills-grid,
@@ -168,21 +204,21 @@ section {
 
 .card {
     background: white;
-    padding: 28px;
+    padding: 26px;
     border-radius: 18px;
-    border: 1px solid #f2dce5;
-    box-shadow: 0 8px 25px rgba(180,110,140,0.06);
-    transition: 0.3s;
+    border: 1px solid var(--border);
+    box-shadow: 0 8px 25px rgba(180,110,140,.06);
+    transition: .3s;
 }
 
 .card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 12px 30px rgba(180,110,140,0.13);
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(180,110,140,.13);
 }
 
 .card h3 {
     font-family: 'Playfair Display', serif;
-    font-size: 22px;
+    font-size: 21px;
     margin-bottom: 12px;
     color: var(--dark-pink);
 }
@@ -195,16 +231,16 @@ section {
 .skill-list {
     display: flex;
     flex-wrap: wrap;
-    gap: 10px;
-    margin-top: 25px;
+    gap: 9px;
+    margin-top: 20px;
 }
 
 .skill {
     background: var(--light-pink);
     color: #a85f7b;
-    padding: 8px 15px;
+    padding: 7px 13px;
     border-radius: 25px;
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 600;
 }
 
@@ -213,7 +249,7 @@ section {
 }
 
 .project-number {
-    font-size: 13px;
+    font-size: 12px;
     color: var(--dark-pink);
     font-weight: bold;
     letter-spacing: 2px;
@@ -225,10 +261,6 @@ section {
     color: var(--dark-pink);
     font-weight: bold;
     text-decoration: none;
-}
-
-.education {
-    background: white;
 }
 
 .timeline {
@@ -243,9 +275,23 @@ section {
 
 .timeline-item h3 {
     color: var(--dark-pink);
+    font-size: 19px;
 }
 
 .timeline-item p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.education {
+    background: white;
+}
+
+.notice {
+    background: #fff1f5;
+    padding: 18px;
+    border-radius: 12px;
+    margin-top: 22px;
     color: var(--muted);
 }
 
@@ -256,7 +302,11 @@ section {
 
 .contact p {
     color: var(--muted);
-    margin-bottom: 20px;
+    margin-bottom: 18px;
+}
+
+.contact .buttons {
+    justify-content: center;
 }
 
 footer {
@@ -267,16 +317,15 @@ footer {
     font-size: 13px;
 }
 
-@media(max-width: 700px) {
+@media(max-width: 760px) {
     nav {
         flex-direction: column;
         gap: 12px;
     }
 
     nav ul {
-        gap: 13px;
-        flex-wrap: wrap;
         justify-content: center;
+        gap: 12px;
     }
 
     nav a {
@@ -284,7 +333,33 @@ footer {
     }
 
     section {
-        padding: 65px 7%;
+        padding: 60px 7%;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero p {
+        margin: auto;
+    }
+
+    .hero .buttons {
+        justify-content: center;
+    }
+
+    .hero-photo img {
+        max-width: 270px;
+        height: 320px;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    .about-photo {
+        text-align: center;
     }
 
     .heading {
@@ -297,233 +372,317 @@ footer {
 <body>
 
 <nav>
-    <div class="logo">Aditi Dhumal.</div>
+    <div class="logo">ADITI.</div>
     <ul>
         <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#contact">Contact</a></li>
     </ul>
 </nav>
 
+<!-- HOME -->
+
 <section class="hero" id="home">
-    <span class="tag">Technology × Business × Innovation</span>
+    <div>
+        <span class="tag">// TECHNOLOGY & BUSINESS</span>
 
-    <h1>Hello, I'm <span>Aditi Dhumal.</span></h1>
+        <h1>Hello, I'm <span>Aditi Dhumal.</span></h1>
 
-    <p>
-        A technology and business enthusiast passionate about
-        Web Development, Data Analytics and Business Analysis.
-        I enjoy transforming ideas into meaningful digital
-        experiences and data-driven solutions.
-    </p>
+        <p>
+            Computer Technology graduate with professional
+            experience in business development and exposure
+            to web development. Passionate about building
+            digital experiences, analysing data and solving
+            business problems through technology.
+        </p>
 
-    <div class="buttons">
-        <a href="#projects" class="btn">Explore My Work</a>
-        <a href="#contact" class="btn btn-outline">Let's Connect</a>
+        <div class="buttons">
+            <a href="#projects" class="btn">Explore My Work</a>
+            <a href="#contact" class="btn btn-outline">Let's Connect</a>
+        </div>
+    </div>
+
+    <div class="hero-photo">
+        <img src="AD.jpeg" alt="Aditi Dhumal">
     </div>
 </section>
 
+<!-- ABOUT -->
+
 <section class="about" id="about">
-    <span class="tag">Get to know me</span>
+    <span class="tag">GET TO KNOW ME</span>
     <h2 class="heading">About Me</h2>
 
-    <p class="subtitle">
-        I am Aditi Dhumal, with a background in Computer
-        Engineering and an interest in technology, analytics
-        and business strategy.
+    <div class="about-content">
+        <div class="about-photo">
+            <img src="AD.jpeg" alt="Aditi Dhumal professional portrait">
+        </div>
 
-        My experience across business development, team
-        coordination and technology has helped me understand
-        both technical solutions and business requirements.
+        <div>
+            <p class="subtitle">
+                I'm Aditi Dhumal, with an academic background
+                in Computer Technology and professional
+                experience across business development,
+                management and web development.
 
-        I am continuously learning and building my skills
-        to create solutions that connect technology with
-        real-world business needs.
-    </p>
+                <br><br>
+
+                My journey has given me exposure to both
+                technical concepts and business operations.
+                I enjoy understanding problems, communicating
+                with people and finding practical solutions.
+
+                <br><br>
+
+                I am now focused on transitioning into a
+                technology-oriented career, particularly
+                Web Development, Data Analytics and
+                Business Analysis.
+
+                <br><br>
+
+                I believe in continuous learning, practical
+                experience and building solutions that
+                create meaningful impact.
+            </p>
+        </div>
+    </div>
 </section>
 
+<!-- SKILLS -->
+
 <section id="skills">
-    <span class="tag">What I bring</span>
-    <h2 class="heading">My Skills</h2>
+    <span class="tag">WHAT I BRING</span>
+    <h2 class="heading">Technical & Professional Skills</h2>
 
     <p class="subtitle">
-        A combination of technical, analytical and business skills.
+        My current skill areas and technologies of interest.
     </p>
 
     <div class="skills-grid">
 
         <div class="card">
             <h3>Web Development</h3>
-            <p>Building responsive and user-friendly websites.</p>
+            <p>Website development and responsive design.</p>
             <div class="skill-list">
                 <span class="skill">HTML</span>
                 <span class="skill">CSS</span>
                 <span class="skill">JavaScript</span>
-                <span class="skill">PHP</span>
-                <span class="skill">Node.js</span>
+                <span class="skill">Web Design</span>
             </div>
         </div>
 
         <div class="card">
             <h3>Data Analytics</h3>
-            <p>Working with data to identify insights and trends.</p>
+            <p>Data handling, analysis and reporting.</p>
             <div class="skill-list">
-                <span class="skill">Python</span>
-                <span class="skill">SQL</span>
                 <span class="skill">Excel</span>
+                <span class="skill">SQL</span>
+                <span class="skill">Python</span>
                 <span class="skill">Power BI</span>
-                <span class="skill">Data Analysis</span>
             </div>
         </div>
 
         <div class="card">
             <h3>Business Analysis</h3>
-            <p>Understanding business needs and improving processes.</p>
+            <p>Understanding business requirements and operations.</p>
             <div class="skill-list">
-                <span class="skill">Business Analysis</span>
                 <span class="skill">Documentation</span>
-                <span class="skill">CRM</span>
                 <span class="skill">Reporting</span>
+                <span class="skill">CRM</span>
                 <span class="skill">Communication</span>
+                <span class="skill">Coordination</span>
             </div>
         </div>
 
     </div>
 </section>
 
-<section class="projects" id="projects">
-    <span class="tag">My Work</span>
-    <h2 class="heading">Featured Projects</h2>
+<!-- EXPERIENCE -->
+
+<section id="experience">
+    <span class="tag">MY PROFESSIONAL JOURNEY</span>
+    <h2 class="heading">Experience</h2>
 
     <p class="subtitle">
-        A selection of my technical and analytical work.
-        Project descriptions and links can be updated as
-        I publish my work.
+        My professional experience has helped me develop
+        communication, coordination, business understanding
+        and problem-solving skills.
+    </p>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <h3>Business Development Executive</h3>
+            <p>Jarv Education | Current</p>
+            <p>
+                Current experience in business development
+                and client-facing responsibilities.
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>Business Analyst & Manager</h3>
+            <p>OTT Ventures LLP</p>
+            <p>
+                Professional experience in business and
+                management-related responsibilities.
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>Business Development Experience</h3>
+            <p>Grace Reality</p>
+            <p>
+                Experience in business development and
+                professional client communication.
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>Web Development Internship</h3>
+            <p>Early Technical Experience</p>
+            <p>
+                Practical exposure to web development
+                and computer technology.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROJECTS -->
+
+<section class="projects" id="projects">
+    <span class="tag">MY WORK</span>
+    <h2 class="heading">Projects & Case Studies</h2>
+
+    <p class="subtitle">
+        A collection of practical projects demonstrating
+        my technical and analytical learning.
     </p>
 
     <div class="projects-grid">
 
         <div class="card">
             <span class="project-number">01 / WEB DEVELOPMENT</span>
-            <h3>Responsive Website</h3>
+            <h3>Responsive Business Website</h3>
             <p>
-                Add your website development project description,
-                technologies used and the problem it solves.
+                A responsive website project demonstrating
+                website structure, styling and user-friendly design.
             </p>
-            <a href="#" class="project-link">Add Project Link →</a>
+            <a href="#" class="project-link">Add GitHub Link →</a>
         </div>
 
         <div class="card">
             <span class="project-number">02 / DATA ANALYTICS</span>
-            <h3>Data Analysis Dashboard</h3>
+            <h3>Business Intelligence Dashboard</h3>
             <p>
-                Add your Excel, SQL or Power BI dashboard project
-                and explain the insights generated.
+                A data analytics project using Excel and
+                Power BI to explore business performance
+                and visualise key metrics.
             </p>
             <a href="#" class="project-link">Add Project Link →</a>
         </div>
 
         <div class="card">
-            <span class="project-number">03 / BUSINESS ANALYSIS</span>
-            <h3>Business Analysis Case Study</h3>
+            <span class="project-number">03 / SQL & PYTHON</span>
+            <h3>Customer Data Analysis</h3>
             <p>
-                Add a business problem, your analysis,
-                recommendations and expected outcomes.
+                A learning project focused on data cleaning,
+                SQL queries and extracting useful insights.
+            </p>
+            <a href="#" class="project-link">Add Project Link →</a>
+        </div>
+
+        <div class="card">
+            <span class="project-number">04 / BUSINESS ANALYSIS</span>
+            <h3>Business Process Case Study</h3>
+            <p>
+                A case study exploring business requirements,
+                workflow documentation and process improvement.
             </p>
             <a href="#" class="project-link">Add Project Link →</a>
         </div>
 
     </div>
-</section>
 
-<section id="experience">
-    <span class="tag">Professional Journey</span>
-    <h2 class="heading">Experience</h2>
-
-    <div class="experience-grid">
-
-        <div class="card">
-            <h3>Business Analysis & Management</h3>
-            <p>
-                Add your OTT Ventures LLP employment dates
-                and your key responsibilities and achievements.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>Business Development</h3>
-            <p>
-                Add your previous business development
-                experience, responsibilities and achievements.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>Web Development</h3>
-            <p>
-                Add your web development internship details
-                and technologies used.
-            </p>
-        </div>
-
+    <div class="notice">
+        Note: These are portfolio project briefs to complete
+        and document. Add actual project links and results
+        before presenting them as completed work.
     </div>
 </section>
+
+<!-- EDUCATION -->
 
 <section class="education" id="education">
-    <span class="tag">Academic Background</span>
+    <span class="tag">ACADEMIC BACKGROUND</span>
     <h2 class="heading">Education</h2>
 
     <div class="timeline">
 
         <div class="timeline-item">
-            <h3>Bachelor's Degree – Pursuing</h3>
-            <p>Computer Engineering / AI & Data Science</p>
-            <p>Add your institution and expected graduation year.</p>
-        </div>
-
-        <div class="timeline-item">
             <h3>Diploma in Computer Technology</h3>
-            <p>Computer Engineering</p>
-            <p>Mumbai University</p>
+            <p>Completed | Mumbai University</p>
+            <p>
+                Three-year diploma programme with a foundation
+                in computer technology and engineering.
+            </p>
         </div>
 
     </div>
+
+    <p class="subtitle">
+        My highest completed qualification is my Diploma
+        in Computer Technology. I continue to develop my
+        professional capabilities through practical learning,
+        technical skills and independent projects.
+    </p>
 </section>
 
+<!-- CONTACT -->
+
 <section class="contact" id="contact">
-    <span class="tag">Let's Work Together</span>
-    <h2 class="heading">Let's Connect!</h2>
+    <span class="tag">LET'S CONNECT</span>
+    <h2 class="heading">Let's Work Together!</h2>
 
     <p>
-        Have an opportunity, project or idea?
-        I'd love to hear from you.
+        I'm open to junior opportunities in Web Development,
+        Data Analytics, Business Analysis and other
+        technology-oriented roles.
     </p>
 
-    <div class="buttons" style="justify-content:center;">
+    <div class="buttons">
+
         <a href="mailto:YOUR_EMAIL@example.com" class="btn">
             Email Me
         </a>
 
         <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"
-           target="_blank" rel="noopener noreferrer"
+           target="_blank"
+           rel="noopener noreferrer"
            class="btn btn-outline">
             LinkedIn
         </a>
 
         <a href="https://github.com/YOUR-GITHUB-USERNAME"
-           target="_blank" rel="noopener noreferrer"
+           target="_blank"
+           rel="noopener noreferrer"
            class="btn btn-outline">
             GitHub
         </a>
+
     </div>
 </section>
 
 <footer>
     <p>© 2026 Aditi Dhumal. All Rights Reserved.</p>
-    <p>Designed with creativity and passion ♡</p>
+    <p>Designed with love ♡</p>
 </footer>
 
 </body>
