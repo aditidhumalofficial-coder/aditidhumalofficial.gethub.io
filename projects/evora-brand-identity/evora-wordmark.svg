@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="title desc">
+<title id="title">ÉVORA beauty wordmark</title><desc id="desc">ÉVORA wordmark in a bold modern serif-inspired typographic treatment.</desc>
+<rect width="900" height="300" rx="18" fill="#171717"/>
+<text x="450" y="164" text-anchor="middle" dominant-baseline="middle" font-family="Georgia,serif" font-size="150" font-weight="700" letter-spacing="9" fill="#FFF0E8">ÉVORA</text>
+<path d="M320 218H580" stroke="#FF3864" stroke-width="5" stroke-linecap="round"/>
+<text x="450" y="258" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="8" fill="#FF3864">BEAUTY, WITHOUT LIMITS.</text>
+</svg>
