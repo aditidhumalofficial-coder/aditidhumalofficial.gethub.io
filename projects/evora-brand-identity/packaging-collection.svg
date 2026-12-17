@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+<title id="title">ÉVORA complete makeup collection packaging concept</title>
+<desc id="desc">A coordinated lineup of fictional makeup packaging: lipstick, foundation, blush compact, mascara, concealer and eyeshadow palette, in matte black, cream and electric pink.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#fff0e8"/><stop offset="1" stop-color="#f4d9dc"/></linearGradient>
+ <linearGradient id="black" x2="1" y2="0"><stop stop-color="#080808"/><stop offset=".5" stop-color="#292929"/><stop offset="1" stop-color="#101010"/></linearGradient>
+ <linearGradient id="pink" x2="1" y2="1"><stop stop-color="#ff7895"/><stop offset="1" stop-color="#ff3864"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#4b2634" flood-opacity=".2"/></filter>
+</defs>
+<rect width="1400" height="900" rx="28" fill="url(#bg)"/>
+<text x="700" y="82" text-anchor="middle" font-family="Georgia,serif" font-size="58" font-weight="bold" letter-spacing="9" fill="#171717">ÉVORA</text>
+<text x="700" y="126" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" letter-spacing="7" fill="#ff3864">THE COMPLETE MAKEUP COLLECTION</text>
+<ellipse cx="700" cy="720" rx="560" ry="55" fill="#b98691" opacity=".15"/>
+<!-- lipstick carton -->
+<g filter="url(#shadow)">
+ <rect x="105" y="250" width="145" height="430" rx="7" fill="url(#black)"/>
+ <rect x="105" y="250" width="145" height="9" fill="#ff3864"/>
+ <text x="177" y="330" text-anchor="middle" font-family="Georgia,serif" font-size="25" font-weight="bold" fill="#fff0e8">ÉVORA</text>
+ <text x="177" y="455" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" letter-spacing="3" fill="#fff0e8">MATTE</text>
+ <text x="177" y="480" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" letter-spacing="3" fill="#fff0e8">LIP COLOUR</text>
+ <text x="177" y="625" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" letter-spacing="2" fill="#ff3864">ICONIC RED</text>
+</g>
+<!-- foundation -->
+<g filter="url(#shadow)">
+ <rect x="335" y="330" width="165" height="350" rx="25" fill="#d6b5a1"/>
+ <rect x="335" y="330" width="165" height="350" rx="25" fill="url(#black)" opacity=".94"/>
+ <rect x="368" y="270" width="99" height="70" rx="10" fill="#171717"/>
+ <rect x="368" y="250" width="99" height="25" rx="5" fill="#ff3864"/>
+ <text x="417" y="435" text-anchor="middle" font-family="Georgia,serif" font-size="23" font-weight="bold" fill="#fff0e8">ÉVORA</text>
+ <text x="417" y="488" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" letter-spacing="2" fill="#fff0e8">SKIN VEIL</text>
+ <text x="417" y="640" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" letter-spacing="2" fill="#ff3864">FOUNDATION</text>
+</g>
+<!-- blush compact -->
+<g filter="url(#shadow)">
+ <rect x="575" y="405" width="195" height="245" rx="28" fill="url(#black)"/>
+ <rect x="589" y="419" width="167" height="217" rx="20" fill="#242424" stroke="#ff3864" stroke-width="2"/>
+ <text x="672" y="475" text-anchor="middle" font-family="Georgia,serif" font-size="24" font-weight="bold" fill="#fff0e8">ÉVORA</text>
+ <circle cx="672" cy="550" r="46" fill="url(#pink)"/>
+ <text x="672" y="618" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" letter-spacing="3" fill="#fff0e8">BLUSH</text>
+</g>
+<!-- mascara -->
+<g filter="url(#shadow)">
+ <rect x="850" y="295" width="105" height="385" rx="48" fill="url(#black)"/>
+ <rect x="850" y="295" width="105" height="95" rx="40" fill="#ff3864"/>
+ <text x="902" y="485" text-anchor="middle" transform="rotate(-90 902 485)" font-family="Georgia,serif" font-size="21" font-weight="bold" letter-spacing="3" fill="#fff0e8">ÉVORA</text>
+ <text x="902" y="620" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" letter-spacing="2" fill="#ff3864">LASH</text>
+</g>
+<!-- concealer -->
+<g filter="url(#shadow)">
+ <rect x="1025" y="375" width="115" height="305" rx="18" fill="url(#black)"/>
+ <rect x="1045" y="320" width="75" height="65" rx="10" fill="#ff3864"/>
+ <text x="1082" y="475" text-anchor="middle" font-family="Georgia,serif" font-size="20" font-weight="bold" fill="#fff0e8">ÉVORA</text>
+ <text x="1082" y="530" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" letter-spacing="2" fill="#fff0e8">CONCEAL</text>
+</g>
+<!-- palette -->
+<g filter="url(#shadow)">
+ <rect x="1175" y="350" width="150" height="330" rx="16" fill="url(#black)"/>
+ <rect x="1188" y="363" width="124" height="304" rx="10" fill="#252525" stroke="#ff3864" stroke-width="2"/>
+ <text x="1250" y="415" text-anchor="middle" font-family="Georgia,serif" font-size="20" font-weight="bold" fill="#fff0e8">ÉVORA</text>
+ <g transform="translate(1205 455)">
+  <circle cx="18" cy="18" r="15" fill="#f1c7b8"/><circle cx="58" cy="18" r="15" fill="#a95f65"/><circle cx="98" cy="18" r="15" fill="#ff3864"/>
+  <circle cx="18" cy="63" r="15" fill="#bd8b76"/><circle cx="58" cy="63" r="15" fill="#5c4148"/><circle cx="98" cy="63" r="15" fill="#e9a6a9"/>
+ </g>
+ <text x="1250" y="615" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" letter-spacing="2" fill="#fff0e8">EYESHADOW</text>
+</g>
+<text x="700" y="815" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" letter-spacing="5" fill="#65434e">CONFIDENT COLOUR. CONSIDERED DESIGN.</text>
+</svg>
